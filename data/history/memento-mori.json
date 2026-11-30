@@ -128,18 +128,18 @@
         "recentChanges": "【v5.1.1】<br>====================================<br>・不具合の修正<br>===================================="
       },
       "2026-11": {
-        "score": 4.4931173,
-        "ratings": 94444,
+        "score": 4.4902754,
+        "ratings": 94455,
         "reviews": 9635,
         "histogram": {
-          "1": 5121,
-          "2": 2036,
-          "3": 3948,
-          "4": 13356,
-          "5": 69970
+          "1": 5177,
+          "2": 2039,
+          "3": 3978,
+          "4": 13343,
+          "5": 69908
         },
         "reviewVelocity": {
-          "perDay": 2.3,
+          "perDay": 2.4,
           "span": 13
         },
         "version": "5.2.0",
@@ -274,19 +274,19 @@
         "recentChanges": "パフォーマンス最適化"
       },
       "2026-11": {
-        "score": 3.9823062,
-        "ratings": 100025,
+        "score": 3.982003,
+        "ratings": 100022,
         "reviews": 29142,
         "histogram": {
-          "1": 13750,
-          "2": 4220,
-          "3": 7322,
-          "4": 19477,
-          "5": 55250
+          "1": 13759,
+          "2": 4219,
+          "3": 7321,
+          "4": 19474,
+          "5": 55243
         },
         "reviewVelocity": {
           "perDay": 0.5,
-          "span": 64
+          "span": 62
         },
         "version": "2.3.168",
         "recentChanges": "パフォーマンス最適化"
@@ -420,15 +420,15 @@
         "recentChanges": "【アップデート内容】<br>アップデート後、「彼岸の月明り」シーズンが始まります。ガイドが完了している場合、そのまま新シーズンストーリー「生死の歌」を体験できます。所属サーバーがサーバー開放から21日以上経過している、かつプレイヤーの共鳴の手のレベルがLv.240に到達し、メインミッション「新たな旅」を達成している場合、シーズン関連コンテンツが解放されます。"
       },
       "2026-11": {
-        "score": 4.2447762,
-        "ratings": 301957,
+        "score": 4.2459016,
+        "ratings": 301985,
         "reviews": 1442,
         "histogram": {
-          "1": 27007,
+          "1": 26960,
           "2": 12148,
-          "3": 15310,
-          "4": 52704,
-          "5": 194650
+          "3": 15264,
+          "4": 52611,
+          "5": 194865
         },
         "reviewVelocity": {
           "perDay": 0.2,
@@ -712,19 +712,19 @@
         "recentChanges": "『勝利の女神：NIKKE』COIN RUSH SHOWDOWN Ver.リリース！<br><br>【新ニケ】<br>SSR ギルティ：マイティバニー<br>SSR シン：スウィフトバニー<br><br>【新イベント】<br>新フルボイスストーリーイベント「COIN RUSH SHOWDOWN」<br>ミニゲーム「THREE COMPANY RUMBLE」<br>14日間ログインイベント<br><br>【新コスチューム】<br>シュガー - キラーラビット<br>マナ - ドランクンラビット<br>クラスト - トリートシェフ<br><br>【その他】<br>ロックされているソロレイドステージでも模擬戦闘が可能に<br>装備改造システムの改善<br>ロビーのショートカットに「ストーリーライン」を追加<br>新プロフィールカードオブジェクト<br>新称号<br><br>【改善事項】<br>※改善事項および不具合の修正内容については、ゲーム内のお知らせをご確認ください。"
       },
       "2026-11": {
-        "score": 4.570526,
-        "ratings": 628462,
+        "score": 4.5714865,
+        "ratings": 628601,
         "reviews": 13965,
         "histogram": {
-          "1": 26660,
-          "2": 6307,
-          "3": 23810,
-          "4": 96682,
-          "5": 474980
+          "1": 26487,
+          "2": 6379,
+          "3": 23780,
+          "4": 96709,
+          "5": 475235
         },
         "reviewVelocity": {
-          "perDay": 3.6,
-          "span": 8
+          "perDay": 3.3,
+          "span": 9
         },
         "version": "153.6.10",
         "recentChanges": "『勝利の女神：NIKKE』4周年記念イベント「MARIA-n」リリース！<br><br>【新ニケ】<br>SSR マリアン：クイーン<br>SSR 紅蓮：神殺<br>SSR ラプンツェル：サンクチュアリ<br><br>【新イベント】<br>4周年フルボイスストーリーイベント「MARIA-n」<br>ミニゲーム「FADING AFFECTION」<br>VOLT TRIP<br><br>【新コスチューム】<br>スノーホワイト : ヘビーアームズ - ラクリモーサ<br>マリアン：クイーン - ラスト・アフェクション<br>ナユタ - 三毒<br>ネオン：ビジョン・アイ - ディアグレイス<br><br>【その他】<br>メインチャプター49、50公開<br>「スキルリセット」機能が期間限定で解放<br>チャンピオンアリーナ正式オープン<br>ジオラマロビー追加<br><br>【改善事項】<br>※改善事項および不具合の修正内容については、ゲーム内のお知らせをご覧ください。"
@@ -858,15 +858,15 @@
         "recentChanges": "・表示ミス及び軽微な不具合の修正"
       },
       "2026-11": {
-        "score": 3.0567358,
-        "ratings": 40108,
-        "reviews": 12471,
+        "score": 3.0569506,
+        "ratings": 40116,
+        "reviews": 12474,
         "histogram": {
-          "1": 16655,
-          "2": 1869,
-          "3": 1859,
-          "4": 1983,
-          "5": 17736
+          "1": 16666,
+          "2": 1868,
+          "3": 1847,
+          "4": 1972,
+          "5": 17757
         },
         "reviewVelocity": {
           "perDay": 7.8,
@@ -879,74 +879,6 @@
   },
   "trends": [],
   "ranking": [
-    {
-      "date": "2026-04-23",
-      "positions": [
-        {
-          "id": "memento-mori",
-          "name": "メメントモリ",
-          "collection": "top_grossing",
-          "rank": 5,
-          "totalInList": 200
-        },
-        {
-          "id": "houchi-shoujo",
-          "name": "放置少女",
-          "collection": "top_grossing",
-          "rank": 8,
-          "totalInList": 200
-        },
-        {
-          "id": "afk-journey",
-          "name": "AFK Journey",
-          "collection": "top_grossing",
-          "rank": 188,
-          "totalInList": 200
-        },
-        {
-          "id": "nikke",
-          "name": "勝利の女神:NIKKE",
-          "collection": "top_grossing",
-          "rank": 3,
-          "totalInList": 200
-        },
-        {
-          "id": "bluearchive",
-          "name": "ブルーアーカイブ",
-          "collection": "top_grossing",
-          "rank": 2,
-          "totalInList": 200
-        },
-        {
-          "id": "memento-mori",
-          "name": "メメントモリ",
-          "collection": "top_free",
-          "rank": 13,
-          "totalInList": 200
-        },
-        {
-          "id": "houchi-shoujo",
-          "name": "放置少女",
-          "collection": "top_free",
-          "rank": 74,
-          "totalInList": 200
-        },
-        {
-          "id": "nikke",
-          "name": "勝利の女神:NIKKE",
-          "collection": "top_free",
-          "rank": 31,
-          "totalInList": 200
-        },
-        {
-          "id": "bluearchive",
-          "name": "ブルーアーカイブ",
-          "collection": "top_free",
-          "rank": 27,
-          "totalInList": 200
-        }
-      ]
-    },
     {
       "date": "2026-04-25",
       "positions": [
@@ -7180,22 +7112,77 @@
           "totalInList": 200
         }
       ]
+    },
+    {
+      "date": "2026-11-30",
+      "positions": [
+        {
+          "id": "memento-mori",
+          "name": "メメントモリ",
+          "collection": "top_grossing",
+          "rank": 11,
+          "totalInList": 200
+        },
+        {
+          "id": "houchi-shoujo",
+          "name": "放置少女",
+          "collection": "top_grossing",
+          "rank": 8,
+          "totalInList": 200
+        },
+        {
+          "id": "afk-journey",
+          "name": "AFK Journey",
+          "collection": "top_grossing",
+          "rank": 122,
+          "totalInList": 200
+        },
+        {
+          "id": "nikke",
+          "name": "勝利の女神:NIKKE",
+          "collection": "top_grossing",
+          "rank": 3,
+          "totalInList": 200
+        },
+        {
+          "id": "bluearchive",
+          "name": "ブルーアーカイブ",
+          "collection": "top_grossing",
+          "rank": 4,
+          "totalInList": 200
+        },
+        {
+          "id": "memento-mori",
+          "name": "メメントモリ",
+          "collection": "top_free",
+          "rank": 18,
+          "totalInList": 200
+        },
+        {
+          "id": "houchi-shoujo",
+          "name": "放置少女",
+          "collection": "top_free",
+          "rank": 49,
+          "totalInList": 200
+        },
+        {
+          "id": "nikke",
+          "name": "勝利の女神:NIKKE",
+          "collection": "top_free",
+          "rank": 43,
+          "totalInList": 200
+        },
+        {
+          "id": "bluearchive",
+          "name": "ブルーアーカイブ",
+          "collection": "top_free",
+          "rank": 46,
+          "totalInList": 200
+        }
+      ]
     }
   ],
   "community": [
-    {
-      "date": "2026-08-25",
-      "stats": {
-        "totalPosts": 2,
-        "postsPerDay": 1.2,
-        "avgScore": 75,
-        "avgComments": 25,
-        "maxScore": 120,
-        "bySubreddit": {
-          "gachagaming": 2
-        }
-      }
-    },
     {
       "date": "2026-08-29",
       "stats": {
@@ -7572,10 +7559,59 @@
           "gachagaming": 2
         }
       }
+    },
+    {
+      "date": "2026-11-30",
+      "stats": {
+        "totalPosts": 2,
+        "postsPerDay": 1.2,
+        "avgScore": 75,
+        "avgComments": 25,
+        "maxScore": 120,
+        "bySubreddit": {
+          "gachagaming": 2
+        }
+      }
     }
   ],
   "reviewTexts": {
     "memento-mori": [
+      {
+        "id": "815ea695-574d-4945-8c14-dc68a68e9c07",
+        "score": 1,
+        "text": "歌が良い以外、なんの面白みも取り柄もないゲーム…",
+        "date": "2026-11-28T19:35:34.716Z",
+        "thumbsUp": 0,
+        "appVersion": "5.2.0",
+        "capturedAt": "2026-11-30T03:01:29.988Z"
+      },
+      {
+        "id": "88587795-3297-41b6-8dea-6a7391d0e066",
+        "score": 4,
+        "text": "プレイするソシャゲを一本に絞るならこれを選ぶのはなかなか理想的に思える。大容量が当たり前の時代に控えめのデータ量、速攻で起動し殆どのモードが低負担。デイリーも慣れれば瞬殺、ウィークリーも軽い。石の配布もなかなかのもの。その上美麗イラストとエフェクトは目に優しい。しかし、メインストーリーがチュートリアルで終わり！？なんて大胆なんだ。以降救世のために長い戦いが始まる。つまりストーリーを追うことについてはストレス皆無です。キャラ別に小話はある。……育成はちょっと辛いが、まったり盆栽するならこれでいいかも？ポイ活の人は毎日真面目に育成と攻略すればプレイヤーレベル110はなんとかなるでしょう。",
+        "date": "2026-11-28T16:42:18.244Z",
+        "thumbsUp": 0,
+        "appVersion": "5.2.0",
+        "capturedAt": "2026-11-30T03:01:29.988Z"
+      },
+      {
+        "id": "d5369bad-8be1-4c6a-93ae-f8113efb348d",
+        "score": 1,
+        "text": "サーバー弱々",
+        "date": "2026-11-28T12:58:29.900Z",
+        "thumbsUp": 0,
+        "appVersion": "5.2.0",
+        "capturedAt": "2026-11-30T03:01:29.988Z"
+      },
+      {
+        "id": "a6cdd2e6-ddbe-4e5a-97ce-32b767dff6a3",
+        "score": 2,
+        "text": "キャラデザやラメントと呼ばれる音楽は最高にいいです。放置ゲーとしては面白く、深いなと思うところもあります。 が、本当に残念なところも多い。ガチャが渋すぎる上にダイヤの配布もかなり少ない。無課金、微課金でできなくはないが、育成面においてもホントに厳しいシステムなので課金必須と言っても過言ではない。今まで色々やってきたけど、ここまで厳しいゲームは初めてです。 恒常キャラを育て切ってしまった後は限定キャラを引き続けなければ成長できない。限定キャラが恒常落ちすることもない。 時々アンケートとかやってくるけど、よい方向への改善はみられない。何のためのアンケートなのか⋯キャラや音楽、世界観が好きで何とかモ",
+        "date": "2026-11-28T07:29:31.864Z",
+        "thumbsUp": 0,
+        "appVersion": "5.2.0",
+        "capturedAt": "2026-11-30T03:01:29.988Z"
+      },
       {
         "id": "a3a83657-f334-47f6-a9f2-add10c43f665",
         "score": 4,
@@ -15058,6 +15094,15 @@
     ],
     "houchi-shoujo": [
       {
+        "id": "3a13148f-77a7-492d-b684-bea161c1ed74",
+        "score": 1,
+        "text": "広告見終わったらやってたゲームが最初に戻るのマジでやめて",
+        "date": "2026-11-28T07:06:16.555Z",
+        "thumbsUp": 0,
+        "appVersion": "2.3.168",
+        "capturedAt": "2026-11-30T03:01:29.988Z"
+      },
+      {
         "id": "1247ba5a-ec96-412a-9465-609b279e7c98",
         "score": 1,
         "text": "オモンナッ!!",
@@ -17475,6 +17520,42 @@
       }
     ],
     "nikke": [
+      {
+        "id": "515e5813-72d5-4c51-bfa3-5115670111c2",
+        "score": 2,
+        "text": "星1から2に変更しました。すべての元凶はピルグリムモールド。一度もピルグリム引けなかったので、格差が非常にきつい。また、T9企業装備はロール別にもなってるため使う装備と使わない装備の所持数に差が出てしまい、育成の効率が非常に悪く感じます（攻撃型の装備が足らず防御型用や回復型用が余るなど）。1対2で交換できるような機能がほしいです（ランダムではなく交換）。また、日課が多く重い、ミニゲームがミニではない等、余計なところでプレイ時間がかかるのがきついです。CDKの回数上限もなぜ設けてるのかわからないので、上限を廃止してほしいです。一方で評価数を見てわかる通り、ゲームとしては非常によいものと思います。",
+        "date": "2026-11-29T02:36:55.600Z",
+        "thumbsUp": 122,
+        "appVersion": "153.6.10",
+        "capturedAt": "2026-11-30T03:01:29.988Z"
+      },
+      {
+        "id": "ebc077f1-ec85-4dae-ba99-d45459b2b466",
+        "score": 5,
+        "text": "ストーリー、ガチャがとても作られていてすっごくハマっちゃう",
+        "date": "2026-11-29T02:35:47.907Z",
+        "thumbsUp": 0,
+        "appVersion": "153.6.10",
+        "capturedAt": "2026-11-30T03:01:29.988Z"
+      },
+      {
+        "id": "9278c87e-ec6c-48e2-8b91-c7802669a2bb",
+        "score": 5,
+        "text": "4周年おめでとうございます。以前からメインストーリーは4年でひと区切りと開発スタッフは言っていましたが、本当に予定通りなのは凄いですね。ほとんどのスマホゲームが中途半端にサ終するか無駄に引き延ばすばかりですからね。また、イベントのMARIA-nでストーリー冒頭の謎へのアンサーが示されたのも最高でした。これからのストーリー2部が楽しみです。なのですが、ストーリーにひと区切り付いてしまったので、これからのマーケティングは難しいですよね、商品展開やイベントで出来そうなことはもう既にやってますし…で、次は何を打ち出すのかと言うとアニメです。アニメ化が近いのではないかと思います。4周年でもアニメPVがい",
+        "date": "2026-11-28T13:16:33.858Z",
+        "thumbsUp": 0,
+        "appVersion": "153.6.10",
+        "capturedAt": "2026-11-30T03:01:29.988Z"
+      },
+      {
+        "id": "8f08da55-ba3d-4ada-9f8e-45e0e88f4de6",
+        "score": 5,
+        "text": "すみません僕もやり続けたいので続けて下さいませよろしくお願いします",
+        "date": "2026-11-28T09:11:44.869Z",
+        "thumbsUp": 0,
+        "appVersion": "153.6.10",
+        "capturedAt": "2026-11-30T03:01:29.988Z"
+      },
       {
         "id": "7e4b7085-c6ea-4c13-956d-ccdf563d6424",
         "score": 1,
@@ -23849,6 +23930,15 @@
       }
     ],
     "bluearchive": [
+      {
+        "id": "49aa9997-9453-42cd-965f-06ab6cb7f3f6",
+        "score": 5,
+        "text": "一言で表すと とても面白いゲームです でもデメリットはありました、ガチャは何回も引かないとレア物が出ません (アロナ嫌い) あとはストレージをほとんど 持ってかれますそんぐらいです。 でも面白いことは確かですそれを踏まえて皆さんやってみて下さい！。自分はめっちゃくちゃ大好きです😆",
+        "date": "2026-11-28T15:06:41.618Z",
+        "thumbsUp": 1,
+        "appVersion": "1.75.479435",
+        "capturedAt": "2026-11-30T03:01:29.988Z"
+      },
       {
         "id": "038a570a-3db8-4a62-a8fd-173977177e1e",
         "score": 1,
@@ -31270,15 +31360,6 @@
   "youtubeChannels": {},
   "twitter": [
     {
-      "date": "2026-08-25",
-      "stats": {
-        "totalTweets": 12,
-        "uniqueAuthors": 12,
-        "tweetsPerDay": 12,
-        "avgTextLength": 29
-      }
-    },
-    {
       "date": "2026-08-29",
       "stats": {
         "totalTweets": 12,
@@ -31532,6 +31613,15 @@
     },
     {
       "date": "2026-11-29",
+      "stats": {
+        "totalTweets": 12,
+        "uniqueAuthors": 12,
+        "tweetsPerDay": 6,
+        "avgTextLength": 29
+      }
+    },
+    {
+      "date": "2026-11-30",
       "stats": {
         "totalTweets": 12,
         "uniqueAuthors": 12,

@@ -146,18 +146,18 @@
         "recentChanges": "【v5.2.0】<br>====================================<br>・不具合の修正<br>===================================="
       },
       "2026-12": {
-        "score": 4.4822197,
-        "ratings": 94637,
+        "score": 4.482675,
+        "ratings": 94648,
         "reviews": 9663,
         "histogram": {
-          "1": 5353,
-          "2": 2089,
-          "3": 3975,
-          "4": 13357,
-          "5": 69855
+          "1": 5337,
+          "2": 2084,
+          "3": 3990,
+          "4": 13370,
+          "5": 69860
         },
         "reviewVelocity": {
-          "perDay": 2.6,
+          "perDay": 2.4,
           "span": 12
         },
         "version": "5.4.2",
@@ -310,19 +310,19 @@
         "recentChanges": "パフォーマンス最適化"
       },
       "2026-12": {
-        "score": 3.9803026,
+        "score": 3.9804041,
         "ratings": 100012,
-        "reviews": 29139,
+        "reviews": 29140,
         "histogram": {
-          "1": 13819,
-          "2": 4193,
+          "1": 13809,
+          "2": 4203,
           "3": 7320,
           "4": 19475,
           "5": 55199
         },
         "reviewVelocity": {
           "perDay": 0.5,
-          "span": 59
+          "span": 60
         },
         "version": "2.3.168",
         "recentChanges": "パフォーマンス最適化"
@@ -475,14 +475,14 @@
       },
       "2026-12": {
         "score": 4.246637,
-        "ratings": 302447,
+        "ratings": 302491,
         "reviews": 1444,
         "histogram": {
-          "1": 27113,
-          "2": 12200,
-          "3": 15364,
-          "4": 51966,
-          "5": 195711
+          "1": 27117,
+          "2": 12202,
+          "3": 15366,
+          "4": 51974,
+          "5": 195740
         },
         "reviewVelocity": {
           "perDay": 0.1,
@@ -802,15 +802,15 @@
         "recentChanges": "『勝利の女神：NIKKE』4周年記念イベント「MARIA-n」リリース！<br><br>【新ニケ】<br>SSR マリアン：クイーン<br>SSR 紅蓮：神殺<br>SSR ラプンツェル：サンクチュアリ<br><br>【新イベント】<br>4周年フルボイスストーリーイベント「MARIA-n」<br>ミニゲーム「FADING AFFECTION」<br>VOLT TRIP<br><br>【新コスチューム】<br>スノーホワイト : ヘビーアームズ - ラクリモーサ<br>マリアン：クイーン - ラスト・アフェクション<br>ナユタ - 三毒<br>ネオン：ビジョン・アイ - ディアグレイス<br><br>【その他】<br>メインチャプター49、50公開<br>「スキルリセット」機能が期間限定で解放<br>チャンピオンアリーナ正式オープン<br>ジオラマロビー追加<br><br>【改善事項】<br>※改善事項および不具合の修正内容については、ゲーム内のお知らせをご覧ください。"
       },
       "2026-12": {
-        "score": 4.5715785,
-        "ratings": 630716,
-        "reviews": 14002,
+        "score": 4.571371,
+        "ratings": 630811,
+        "reviews": 14001,
         "histogram": {
-          "1": 26819,
-          "2": 6104,
-          "3": 23611,
-          "4": 97362,
-          "5": 476803
+          "1": 26840,
+          "2": 6150,
+          "3": 23586,
+          "4": 97359,
+          "5": 476852
         },
         "reviewVelocity": {
           "perDay": 3.1,
@@ -966,19 +966,19 @@
         "recentChanges": "・表示ミス及び軽微な不具合の修正"
       },
       "2026-12": {
-        "score": 3.0490956,
-        "ratings": 40182,
-        "reviews": 12490,
+        "score": 3.0513947,
+        "ratings": 40185,
+        "reviews": 12492,
         "histogram": {
-          "1": 16778,
-          "2": 1900,
-          "3": 1806,
+          "1": 16760,
+          "2": 1888,
+          "3": 1815,
           "4": 1961,
-          "5": 17733
+          "5": 17756
         },
         "reviewVelocity": {
-          "perDay": 3.6,
-          "span": 8
+          "perDay": 3.1,
+          "span": 10
         },
         "version": "1.75.479435",
         "recentChanges": "・表示ミス及び軽微な不具合の修正"
@@ -987,81 +987,6 @@
   },
   "trends": [],
   "ranking": [
-    {
-      "date": "2026-05-10",
-      "positions": [
-        {
-          "id": "memento-mori",
-          "name": "メメントモリ",
-          "collection": "top_grossing",
-          "rank": 5,
-          "totalInList": 200
-        },
-        {
-          "id": "houchi-shoujo",
-          "name": "放置少女",
-          "collection": "top_grossing",
-          "rank": 6,
-          "totalInList": 200
-        },
-        {
-          "id": "afk-journey",
-          "name": "AFK Journey",
-          "collection": "top_grossing",
-          "rank": 100,
-          "totalInList": 200
-        },
-        {
-          "id": "nikke",
-          "name": "勝利の女神:NIKKE",
-          "collection": "top_grossing",
-          "rank": 1,
-          "totalInList": 200
-        },
-        {
-          "id": "bluearchive",
-          "name": "ブルーアーカイブ",
-          "collection": "top_grossing",
-          "rank": 14,
-          "totalInList": 200
-        },
-        {
-          "id": "memento-mori",
-          "name": "メメントモリ",
-          "collection": "top_free",
-          "rank": 12,
-          "totalInList": 200
-        },
-        {
-          "id": "houchi-shoujo",
-          "name": "放置少女",
-          "collection": "top_free",
-          "rank": 57,
-          "totalInList": 200
-        },
-        {
-          "id": "afk-journey",
-          "name": "AFK Journey",
-          "collection": "top_free",
-          "rank": 45,
-          "totalInList": 200
-        },
-        {
-          "id": "nikke",
-          "name": "勝利の女神:NIKKE",
-          "collection": "top_free",
-          "rank": 17,
-          "totalInList": 200
-        },
-        {
-          "id": "bluearchive",
-          "name": "ブルーアーカイブ",
-          "collection": "top_free",
-          "rank": 52,
-          "totalInList": 200
-        }
-      ]
-    },
     {
       "date": "2026-05-15",
       "positions": [
@@ -7232,22 +7157,77 @@
           "totalInList": 200
         }
       ]
+    },
+    {
+      "date": "2026-12-21",
+      "positions": [
+        {
+          "id": "memento-mori",
+          "name": "メメントモリ",
+          "collection": "top_grossing",
+          "rank": 7,
+          "totalInList": 200
+        },
+        {
+          "id": "houchi-shoujo",
+          "name": "放置少女",
+          "collection": "top_grossing",
+          "rank": 6,
+          "totalInList": 200
+        },
+        {
+          "id": "afk-journey",
+          "name": "AFK Journey",
+          "collection": "top_grossing",
+          "rank": 199,
+          "totalInList": 200
+        },
+        {
+          "id": "nikke",
+          "name": "勝利の女神:NIKKE",
+          "collection": "top_grossing",
+          "rank": 5,
+          "totalInList": 200
+        },
+        {
+          "id": "bluearchive",
+          "name": "ブルーアーカイブ",
+          "collection": "top_grossing",
+          "rank": 20,
+          "totalInList": 200
+        },
+        {
+          "id": "memento-mori",
+          "name": "メメントモリ",
+          "collection": "top_free",
+          "rank": 30,
+          "totalInList": 200
+        },
+        {
+          "id": "houchi-shoujo",
+          "name": "放置少女",
+          "collection": "top_free",
+          "rank": 62,
+          "totalInList": 200
+        },
+        {
+          "id": "nikke",
+          "name": "勝利の女神:NIKKE",
+          "collection": "top_free",
+          "rank": 55,
+          "totalInList": 200
+        },
+        {
+          "id": "bluearchive",
+          "name": "ブルーアーカイブ",
+          "collection": "top_free",
+          "rank": 56,
+          "totalInList": 200
+        }
+      ]
     }
   ],
   "community": [
-    {
-      "date": "2026-09-28",
-      "stats": {
-        "totalPosts": 2,
-        "postsPerDay": 1.2,
-        "avgScore": 75,
-        "avgComments": 25,
-        "maxScore": 120,
-        "bySubreddit": {
-          "gachagaming": 2
-        }
-      }
-    },
     {
       "date": "2026-10-01",
       "stats": {
@@ -7624,10 +7604,41 @@
           "gachagaming": 2
         }
       }
+    },
+    {
+      "date": "2026-12-21",
+      "stats": {
+        "totalPosts": 2,
+        "postsPerDay": 1.2,
+        "avgScore": 75,
+        "avgComments": 25,
+        "maxScore": 120,
+        "bySubreddit": {
+          "gachagaming": 2
+        }
+      }
     }
   ],
   "reviewTexts": {
     "memento-mori": [
+      {
+        "id": "03476541-f6e6-4ac3-acf0-f35f9800a303",
+        "score": 5,
+        "text": "僕の知っている豪華声優陣が演じているだけ有って、可愛いキャラがいっぱいいてストーリー自体もサクサク進めて、正に神ゲーだと思いました。",
+        "date": "2026-12-19T10:09:23.212Z",
+        "thumbsUp": 0,
+        "appVersion": "5.4.2",
+        "capturedAt": "2026-12-21T00:51:19.959Z"
+      },
+      {
+        "id": "4dbd9b22-891a-4176-a98c-ebb1640a9767",
+        "score": 5,
+        "text": "イラストや曲など丁寧に世界観が作られていてよいと思います。",
+        "date": "2026-12-19T03:36:44.106Z",
+        "thumbsUp": 0,
+        "appVersion": "5.4.2",
+        "capturedAt": "2026-12-21T00:51:19.959Z"
+      },
       {
         "id": "9c507619-188d-4aa2-a49e-ffd67bb79265",
         "score": 5,
@@ -15542,6 +15553,15 @@
     ],
     "houchi-shoujo": [
       {
+        "id": "2a146556-fa81-45ae-a250-13b28fc45e96",
+        "score": 2,
+        "text": "キャラ数の多さを謳っているが、実質活躍できるのは全体の1、2割程度。これらキャラも、半年もすれば型落ちとなり、ポッと出の新キャラにその座を奪われる…。これの繰り返し（MR登場以降はそのサイクルが急加速）。 とにかくキャラ格差が酷く、性能が低いキャラはどれどけ手間暇かけて育てても報われない…高レアリティキャラにはまったく歯が立たない。 挙げ句、EXレアなんてものが出てきて、今まで育ててきたキャラが進化するのではなく、同姓同名の別個体扱いのため、これまた何一つ報われない。 最新のキャラ取ったもの勝ち。 育成自体はそれなりに楽しいから勿体ない",
+        "date": "2026-12-19T14:02:20.988Z",
+        "thumbsUp": 6,
+        "appVersion": "2.3.168",
+        "capturedAt": "2026-12-21T00:51:19.959Z"
+      },
+      {
         "id": "14cba312-4e64-4cb3-977b-217ab94962a3",
         "score": 4,
         "text": "戦馬についてですが、現状より戦力が上がる戦馬を入手したときに、装備や私装のようにボタン一つ押すだけで切り換えられるように出来ないでしょうか。ご検討お願いします。",
@@ -18076,6 +18096,51 @@
       }
     ],
     "nikke": [
+      {
+        "id": "5b1c3d15-bfdb-4383-a7d9-d8c27077e1c2",
+        "score": 5,
+        "text": "ストーリー最高！",
+        "date": "2026-12-19T15:16:05.217Z",
+        "thumbsUp": 2,
+        "appVersion": "154.8.6",
+        "capturedAt": "2026-12-21T00:51:19.959Z"
+      },
+      {
+        "id": "4751de6a-ddfa-435a-a2d0-c5a92acbcf6c",
+        "score": 5,
+        "text": "マジでストーリーが面白い あとエロい",
+        "date": "2026-12-19T06:19:15.865Z",
+        "thumbsUp": 0,
+        "appVersion": "154.8.6",
+        "capturedAt": "2026-12-21T00:51:19.959Z"
+      },
+      {
+        "id": "f8bfee2d-95ae-4810-90db-5fbf0910fe35",
+        "score": 1,
+        "text": "マルウェア被害者です。 ユーザ自身による復旧作業時間は1円の価値もなく、何をされたか分からないため導入したセキュリティソフトは、我々とは関係ない、と突っぱねられました。 あなたの時間と環境を守れるのはあなた自身です、リスクのあるアプリのインストールはおすすめしません。",
+        "date": "2026-12-19T03:33:09.950Z",
+        "thumbsUp": 4,
+        "appVersion": "154.8.6",
+        "capturedAt": "2026-12-21T00:51:19.959Z"
+      },
+      {
+        "id": "8e6baacc-6a35-4b64-a374-1ed26a108c58",
+        "score": 5,
+        "text": "特にサウンドが素晴らしい。世界観的にロックやパンクが主体ですが、ポップス、ヒーリング、オーケストラ、アニソン何でもあるしどれも素晴らしい。 音楽目的で始めても良いと思います。",
+        "date": "2026-12-19T02:20:03.753Z",
+        "thumbsUp": 0,
+        "appVersion": "154.8.6",
+        "capturedAt": "2026-12-21T00:51:19.959Z"
+      },
+      {
+        "id": "2b8a5f35-e225-4ead-a751-4c78c8071392",
+        "score": 4,
+        "text": "広告で見かけたあるキャラクターに惹かれて始めました。ストーリーを始めその他コンテンツにも大変満足させてもらってますが、恒常であるそのキャラを未だに獲得できていません。新規向けの好きな恒常キャラ獲得チケット(有料でも可)があったらなぁと毎日思っています。",
+        "date": "2026-12-19T01:37:31.911Z",
+        "thumbsUp": 1,
+        "appVersion": "154.8.6",
+        "capturedAt": "2026-12-21T00:51:19.959Z"
+      },
       {
         "id": "60e01c0c-6277-4bf4-a006-67eaaa1e8028",
         "score": 5,
@@ -32690,15 +32755,6 @@
   "youtubeChannels": {},
   "twitter": [
     {
-      "date": "2026-09-28",
-      "stats": {
-        "totalTweets": 12,
-        "uniqueAuthors": 12,
-        "tweetsPerDay": 6,
-        "avgTextLength": 29
-      }
-    },
-    {
       "date": "2026-10-01",
       "stats": {
         "totalTweets": 12,
@@ -32952,6 +33008,15 @@
     },
     {
       "date": "2026-12-20",
+      "stats": {
+        "totalTweets": 12,
+        "uniqueAuthors": 12,
+        "tweetsPerDay": 6,
+        "avgTextLength": 29
+      }
+    },
+    {
+      "date": "2026-12-21",
       "stats": {
         "totalTweets": 12,
         "uniqueAuthors": 12,

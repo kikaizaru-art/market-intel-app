@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-27T01:05:57.318Z",
+  "collected_at": "2026-12-28T01:49:35.588Z",
   "domain": "memento-mori",
   "trends": {
     "source": "Google Trends (empty)",
@@ -15,7 +15,7 @@
   },
   "reviews": {
     "source": "Google Play",
-    "fetched_at": "2026-12-27T01:06:01.079Z",
+    "fetched_at": "2026-12-28T01:49:38.060Z",
     "apps": [
       {
         "id": "memento-mori",
@@ -25,8 +25,8 @@
         "store_id": "jp.boi.mementomori.android",
         "appInfo": {
           "title": "メメントモリ",
-          "score": 4.4865446,
-          "ratings": 94702,
+          "score": 4.489527,
+          "ratings": 94712,
           "reviews": 9669,
           "installs": "1,000,000+",
           "developer": "Bank of Innovation, Inc.",
@@ -34,14 +34,54 @@
           "version": "5.5.0",
           "recentChanges": "【v5.5.0】<br>====================================<br>・不具合の修正<br>====================================",
           "histogram": {
-            "1": 5249,
-            "2": 2138,
-            "3": 3948,
-            "4": 13302,
-            "5": 70057
+            "1": 5212,
+            "2": 2110,
+            "3": 3940,
+            "4": 13275,
+            "5": 70169
           }
         },
         "recentReviews": [
+          {
+            "id": "9c4ede95-15c4-4a7d-ac19-ced756451622",
+            "userName": "Yoshiyuki Asanuma",
+            "score": 5,
+            "text": "のんびり進められて音楽も良い",
+            "date": "2026-12-26T23:51:12.927Z",
+            "thumbsUp": 0
+          },
+          {
+            "id": "c7381e59-0326-4d64-8c86-dfe945887511",
+            "userName": "横田輝光",
+            "score": 5,
+            "text": "正直不満なんていくらでもあるけどそれ以上に魅力に溢れてるよなぁ",
+            "date": "2026-12-26T23:17:01.931Z",
+            "thumbsUp": 0
+          },
+          {
+            "id": "354d91d6-41a1-4d37-a440-60c74b42824f",
+            "userName": "高橋将太",
+            "score": 5,
+            "text": "放置で強くなれる",
+            "date": "2026-12-26T21:16:59.222Z",
+            "thumbsUp": 0
+          },
+          {
+            "id": "eeae4e1f-599e-4d12-b598-4201a3728dd8",
+            "userName": "新田香織",
+            "score": 5,
+            "text": "放置ゲームでも同ギルドの人達と話せるのが楽しいしイベントも豊富でありがたいです‼️ですがアプデの時私の容量が少ないのか分かりませんが一気に1ギガほど食うのでちょっとなー、と思いました！それと少し容量食いすぎかなー、と思います🤔",
+            "date": "2026-12-26T01:29:45.230Z",
+            "thumbsUp": 0
+          },
+          {
+            "id": "5d5d3940-9e80-48b8-b4d7-66cf3e320d54",
+            "userName": "香-kou-*",
+            "score": 5,
+            "text": "久しぶりのRPGでしたが、繊細な音楽やキャラクターの声に耳を傾けつつ、楽しくストーリーを進めています☆",
+            "date": "2026-12-26T01:08:30.739Z",
+            "thumbsUp": 0
+          },
           {
             "id": "6b8ebf03-6604-40a3-869f-c5c4cb448044",
             "userName": "TheMore1215",
@@ -99,14 +139,6 @@
             "thumbsUp": 1
           },
           {
-            "id": "03476541-f6e6-4ac3-acf0-f35f9800a303",
-            "userName": "かずっちゅう",
-            "score": 5,
-            "text": "僕の知っている豪華声優陣が演じているだけ有って、可愛いキャラがいっぱいいてストーリー自体もサクサク進めて、正に神ゲーだと思いました。",
-            "date": "2026-12-19T10:09:23.212Z",
-            "thumbsUp": 0
-          },
-          {
             "id": "4dbd9b22-891a-4176-a98c-ebb1640a9767",
             "userName": "Hide",
             "score": 5,
@@ -129,14 +161,6 @@
             "text": "昨日プレイしたらデータが消えていたのですぐにアンインストールしました。",
             "date": "2026-12-17T22:09:42.142Z",
             "thumbsUp": 0
-          },
-          {
-            "id": "2a92c250-9ad7-4b25-b0d1-9ea5ef32dee7",
-            "userName": "ああ",
-            "score": 1,
-            "text": "何が面白いのかわからない、ただ金を溶かすだけ",
-            "date": "2026-12-17T22:04:23.942Z",
-            "thumbsUp": 2
           },
           {
             "id": "240917ec-48cb-484a-82a6-a5880fd69f57",
@@ -257,30 +281,6 @@
             "text": "放置少女を優しいタッチで絵本化したような感じ…機能性や脚本としては独創的で、そこら辺の放置アプリよりもいい点を採れているが…重課金ユーザーには優しい仕様なので、バトルリーグ戦だと重課金勢とのバトルだと無課金には不利。11/3に追記、復帰してみたものの、一応カムバックキャンペーンのミッションは整っているが、1周年キャンペーンミッションで消えた…ガチャもやや辛口。…追記…宝石姫のようにピックアップされてないキャラを増設できないので好みのキャラをウィッシュリストに登録できないし、ギルド勧誘がやや執拗いし、ギルバトしないと達成できないミッションパネルも含むようだ…しかも束縛感があるし…出来れば一人で遊",
             "date": "2026-12-12T12:50:01.308Z",
             "thumbsUp": 25
-          },
-          {
-            "id": "749a2175-58c5-473e-a316-4cc462aa836a",
-            "userName": "HITひでちん",
-            "score": 5,
-            "text": "面白いよ～(*´ー｀*)",
-            "date": "2026-12-12T10:43:07.996Z",
-            "thumbsUp": 0
-          },
-          {
-            "id": "a618af7b-0885-4673-9c5b-5e054f4b5633",
-            "userName": "大木昇（のぼぼ）",
-            "score": 5,
-            "text": "楽しい",
-            "date": "2026-12-12T02:28:00.388Z",
-            "thumbsUp": 0
-          },
-          {
-            "id": "9fa62ccf-59fd-4452-b49c-6cd2bc37ae97",
-            "userName": "Pega Uni",
-            "score": 5,
-            "text": "音楽も世界観も好きです。",
-            "date": "2026-12-11T23:48:43.617Z",
-            "thumbsUp": 0
           }
         ],
         "reviewVelocity": {
@@ -442,15 +442,15 @@
           },
           {
             "month": "2026-12",
-            "score": 4.4865446,
-            "ratings": 94702,
+            "score": 4.489527,
+            "ratings": 94712,
             "reviews": 9669,
             "histogram": {
-              "1": 5249,
-              "2": 2138,
-              "3": 3948,
-              "4": 13302,
-              "5": 70057
+              "1": 5212,
+              "2": 2110,
+              "3": 3940,
+              "4": 13275,
+              "5": 70169
             },
             "reviewVelocity": {
               "perDay": 2.1,
@@ -461,6 +461,51 @@
           }
         ],
         "reviewTextsHistory": [
+          {
+            "id": "9c4ede95-15c4-4a7d-ac19-ced756451622",
+            "score": 5,
+            "text": "のんびり進められて音楽も良い",
+            "date": "2026-12-26T23:51:12.927Z",
+            "thumbsUp": 0,
+            "appVersion": "5.5.0",
+            "capturedAt": "2026-12-28T01:49:43.712Z"
+          },
+          {
+            "id": "c7381e59-0326-4d64-8c86-dfe945887511",
+            "score": 5,
+            "text": "正直不満なんていくらでもあるけどそれ以上に魅力に溢れてるよなぁ",
+            "date": "2026-12-26T23:17:01.931Z",
+            "thumbsUp": 0,
+            "appVersion": "5.5.0",
+            "capturedAt": "2026-12-28T01:49:43.712Z"
+          },
+          {
+            "id": "354d91d6-41a1-4d37-a440-60c74b42824f",
+            "score": 5,
+            "text": "放置で強くなれる",
+            "date": "2026-12-26T21:16:59.222Z",
+            "thumbsUp": 0,
+            "appVersion": "5.5.0",
+            "capturedAt": "2026-12-28T01:49:43.712Z"
+          },
+          {
+            "id": "eeae4e1f-599e-4d12-b598-4201a3728dd8",
+            "score": 5,
+            "text": "放置ゲームでも同ギルドの人達と話せるのが楽しいしイベントも豊富でありがたいです‼️ですがアプデの時私の容量が少ないのか分かりませんが一気に1ギガほど食うのでちょっとなー、と思いました！それと少し容量食いすぎかなー、と思います🤔",
+            "date": "2026-12-26T01:29:45.230Z",
+            "thumbsUp": 0,
+            "appVersion": "5.5.0",
+            "capturedAt": "2026-12-28T01:49:43.712Z"
+          },
+          {
+            "id": "5d5d3940-9e80-48b8-b4d7-66cf3e320d54",
+            "score": 5,
+            "text": "久しぶりのRPGでしたが、繊細な音楽やキャラクターの声に耳を傾けつつ、楽しくストーリーを進めています☆",
+            "date": "2026-12-26T01:08:30.739Z",
+            "thumbsUp": 0,
+            "appVersion": "5.5.0",
+            "capturedAt": "2026-12-28T01:49:43.712Z"
+          },
           {
             "id": "6b8ebf03-6604-40a3-869f-c5c4cb448044",
             "score": 5,
@@ -8428,7 +8473,7 @@
         "appInfo": {
           "title": "放置少女 - 百花繚乱の萌姫たち",
           "score": 3.9794464,
-          "ratings": 100008,
+          "ratings": 100007,
           "reviews": 29136,
           "installs": "5,000,000+",
           "developer": "C4 Connect Inc.",
@@ -8440,7 +8485,7 @@
             "2": 4212,
             "3": 7325,
             "4": 19455,
-            "5": 55183
+            "5": 55182
           }
         },
         "recentReviews": [
@@ -8450,7 +8495,7 @@
             "score": 3,
             "text": "課金が高すぎる笑 1回で武将手に入らないしほぼ詐欺",
             "date": "2026-12-25T01:39:24.667Z",
-            "thumbsUp": 4
+            "thumbsUp": 6
           },
           {
             "id": "cbee231c-7f46-471d-a8d9-625d1c37c270",
@@ -8845,14 +8890,14 @@
           {
             "month": "2026-12",
             "score": 3.9794464,
-            "ratings": 100008,
+            "ratings": 100007,
             "reviews": 29136,
             "histogram": {
               "1": 13828,
               "2": 4212,
               "3": 7325,
               "4": 19455,
-              "5": 55183
+              "5": 55182
             },
             "reviewVelocity": {
               "perDay": 0.5,
@@ -10268,8 +10313,8 @@
         "store_id": "com.farlightgames.igame.gp",
         "appInfo": {
           "title": "AFK：ジャーニー",
-          "score": 4.2488823,
-          "ratings": 302631,
+          "score": 4.246657,
+          "ratings": 302655,
           "reviews": 1445,
           "installs": "5,000,000+",
           "developer": "FARLIGHT",
@@ -10277,21 +10322,29 @@
           "version": "1.8.31",
           "recentChanges": "【アップデート内容】<br>1．カタストロフ英雄の追加：「堕落の処刑人」ウェニエルを追加します。<br>2．ボイドビジターの追加：「論理の名探偵」ホームズを追加します。<br>3．グレイヴボーン英雄の追加：「怠惰の吸血鬼」テペシュを追加します。<br>4．サブミッション【鴉の囁き】を追加。メインシナリオ「生死の歌」クリア後に開放されます。",
           "histogram": {
-            "1": 27031,
-            "2": 12159,
-            "3": 15323,
-            "4": 51847,
-            "5": 196179
+            "1": 26979,
+            "2": 12563,
+            "3": 15275,
+            "4": 51700,
+            "5": 196045
           }
         },
         "recentReviews": [
+          {
+            "id": "e1ec05a7-7fd5-49be-b805-85a95a5c1938",
+            "userName": "タラヨタ",
+            "score": 2,
+            "text": "残念ながらストーリーを読み進める事以外は特に面白いものは無い",
+            "date": "2026-12-26T03:54:28.580Z",
+            "thumbsUp": 0
+          },
           {
             "id": "4f0aa8b0-cad6-4e79-a43e-913e0b4d2067",
             "userName": "加藤郁",
             "score": 5,
             "text": "めっちゃくちゃ楽しいゲームです！ 嫌いなキャラクターがいないのが自分では珍しくて、とても気に入ってます！！ 謎解きも、攻略を見ないで自力でやって出来たときのスッキリ感を味わってます！！ ガチャは、個人的に満足してます！！ ストーリーも面白いのでおすすめです！",
             "date": "2026-12-17T04:39:10.802Z",
-            "thumbsUp": 0
+            "thumbsUp": 1
           },
           {
             "id": "f95e86ce-6404-4fae-a40f-350376475fde",
@@ -10387,7 +10440,7 @@
             "score": 2,
             "text": "グラフィックは素晴らしいが、よほどPvPが好きな人じゃないと運営の方向性と合わないと思います。 またイベントルールが毎回目立たないところにあり、説明を読んだ人、読んでない人で大きな情報格差が生まれています。利敵行為になる操作もできてしまうので共闘コンテンツでは非常にイライラさせられます。 ついでにイベント7個くらい同時開催するのやめて欲しい。デイリーの種類も多いし、少なくともAFK(放置)プレイは期待しない方が良いと思います。",
             "date": "2026-08-23T15:57:39.755Z",
-            "thumbsUp": 10
+            "thumbsUp": 11
           },
           {
             "id": "53fe8cdf-4928-4ea4-8cf7-bf0a590335d8",
@@ -10467,7 +10520,7 @@
             "score": 4,
             "text": "　今までやったスマホゲームの中でも一番まとまっている感がある。グラフィックが細かいわけでもなく背景よりもキャラのほうが活きている。コンテンツなどの要素も丁度よいくらいだと思います。 　定期的にイベントもやっているようだし悪い点があまり見つからない。もう少し早くやっていれば、つ　づけていたかもしれない。 　あ、唯一の悪い点は容量でした。約15ギガなります。 　★4つは、この容量のせいと思ってください。 　",
             "date": "2026-07-21T10:17:11.458Z",
-            "thumbsUp": 10
+            "thumbsUp": 11
           },
           {
             "id": "59d035f0-2419-4b9e-a32c-b1ee63615765",
@@ -10516,19 +10569,11 @@
             "text": "フリーレンのコラボが最高！！！好きなキャラクターをすぐに取れたし！めちゃおすすめ！ストレスを何も感じずにプレーできた！画像もめちゃいいです！",
             "date": "2026-05-24T03:37:36.253Z",
             "thumbsUp": 0
-          },
-          {
-            "id": "6dd0210f-497f-4804-909c-60697bbce878",
-            "userName": "木戸哲朗（木戸哲朗）",
-            "score": 3,
-            "text": "2年近くほぼ毎日ログインして遊んでます。 かなり好みが分かれるゲーム性をしてます。 ただ、世界観はいいです。本当に毎シーズン事のストーリーにいつも酔いしれます。 このゲームはガチで遊ぶ場合。本質は、資産管理ゲーと情報戦略です。 キャラの手持ちを増やして、その資産でユーザー同士の情報収集を行い、そして最適解を把握する。そんな感じですね。 ストーリー楽しむだけの楽しみ方も可能で しっかり毎日イベントと日課をこなしていれば、毎月１０万ダイヤは集まります。 ただ、キャラを全て追う場合は、毎週2回の1000円ほどの課金が必要かもです。 しかし、それ以上の課金はPVPは頑張らない方には必要ありません。PV",
-            "date": "2026-05-20T05:49:05.620Z",
-            "thumbsUp": 4
           }
         ],
         "reviewVelocity": {
           "perDay": 0.1,
-          "span": 211
+          "span": 216
         },
         "monthlyHistory": [
           {
@@ -10685,25 +10730,34 @@
           },
           {
             "month": "2026-12",
-            "score": 4.2488823,
-            "ratings": 302631,
+            "score": 4.246657,
+            "ratings": 302655,
             "reviews": 1445,
             "histogram": {
-              "1": 27031,
-              "2": 12159,
-              "3": 15323,
-              "4": 51847,
-              "5": 196179
+              "1": 26979,
+              "2": 12563,
+              "3": 15275,
+              "4": 51700,
+              "5": 196045
             },
             "reviewVelocity": {
               "perDay": 0.1,
-              "span": 211
+              "span": 216
             },
             "version": "1.8.31",
             "recentChanges": "【アップデート内容】<br>1．カタストロフ英雄の追加：「堕落の処刑人」ウェニエルを追加します。<br>2．ボイドビジターの追加：「論理の名探偵」ホームズを追加します。<br>3．グレイヴボーン英雄の追加：「怠惰の吸血鬼」テペシュを追加します。<br>4．サブミッション【鴉の囁き】を追加。メインシナリオ「生死の歌」クリア後に開放されます。"
           }
         ],
         "reviewTextsHistory": [
+          {
+            "id": "e1ec05a7-7fd5-49be-b805-85a95a5c1938",
+            "score": 2,
+            "text": "残念ながらストーリーを読み進める事以外は特に面白いものは無い",
+            "date": "2026-12-26T03:54:28.580Z",
+            "thumbsUp": 0,
+            "appVersion": "1.8.31",
+            "capturedAt": "2026-12-28T01:49:43.712Z"
+          },
           {
             "id": "4f0aa8b0-cad6-4e79-a43e-913e0b4d2067",
             "score": 5,
@@ -12321,31 +12375,23 @@
         "store_id": "com.proximabeta.nikke",
         "appInfo": {
           "title": "勝利の女神：NIKKE",
-          "score": 4.572407,
-          "ratings": 631230,
-          "reviews": 14001,
+          "score": 4.5728726,
+          "ratings": 631323,
+          "reviews": 14002,
           "installs": "10,000,000+",
           "developer": "Level Infinite",
           "updated": 1795514065000,
           "version": "154.8.6",
           "recentChanges": "『勝利の女神：NIKKE』A.C.P.U. HO HO HOLD IT! Ver.リリース！<br><br>【新ニケ】<br>SSR ブレッディ：サンタシュトーレン<br>SSR キリ：ブラインドルドルフ<br><br>【新イベント】<br>新フルボイスストーリーイベント「A.C.P.U. HO HO HOLD IT!」<br>ミニゲーム「MECHA PATROL DRIFT」<br>21日間ログインイベント<br><br>【新コスチューム】<br>ロザンナ - ヴェイルド・ピオニー<br>ポリ - ヒドゥン・バッジ<br>アンカー：イノセントメイド - スクイシーマフラー<br><br>【その他】<br>アリーナのリプレイおよび戦闘ログを改善<br>迎撃戦のクイック戦闘回数の選択機能を追加<br>新プロフィールカードオブジェクト<br>新称号<br><br>【改善事項】<br>※改善事項および不具合の修正内容については、ゲーム内のお知らせをご確認ください。",
           "histogram": {
-            "1": 26638,
-            "2": 6151,
-            "3": 23588,
-            "4": 97710,
-            "5": 477131
+            "1": 26598,
+            "2": 6126,
+            "3": 23589,
+            "4": 97679,
+            "5": 477319
           }
         },
         "recentReviews": [
-          {
-            "id": "665b458a-8d17-428f-8433-cdcebbcbbe8f",
-            "userName": "ひさし",
-            "score": 5,
-            "text": "射-車-社-写-辺理-手数値。",
-            "date": "2026-12-25T02:24:23.234Z",
-            "thumbsUp": 2
-          },
           {
             "id": "1400f522-2bb7-43ef-94c1-7231712f2eaf",
             "userName": "1456 isikoro",
@@ -12448,7 +12494,7 @@
             "score": 1,
             "text": "マルウェア被害者です。 ユーザ自身による復旧作業時間は1円の価値もなく、何をされたか分からないため導入したセキュリティソフトは、我々とは関係ない、と突っぱねられました。 あなたの時間と環境を守れるのはあなた自身です、リスクのあるアプリのインストールはおすすめしません。",
             "date": "2026-12-19T03:33:09.950Z",
-            "thumbsUp": 17
+            "thumbsUp": 18
           },
           {
             "id": "8e6baacc-6a35-4b64-a374-1ed26a108c58",
@@ -12472,7 +12518,7 @@
             "score": 1,
             "text": "サ開からやってましたが、投稿時点で引退しました。まさか自分のpcが感染し、そのマルウェア感染の件で問合せしてもそのまま放置されるとは思いませんでした。ロクな運営ではないことが再認識できました。 今後テンセントが関わっているゲームには手を出すことはないでしょう。",
             "date": "2026-12-18T04:59:36.564Z",
-            "thumbsUp": 39
+            "thumbsUp": 40
           },
           {
             "id": "60e01c0c-6277-4bf4-a006-67eaaa1e8028",
@@ -12488,7 +12534,7 @@
             "score": 1,
             "text": "PCスマホ両刀ユーザーですが、こちらでちょいと。 マルウェアの件でマルウェアに感染した人は申請すれば支援するかもと言う話があったので、PCのOS再インストールした日付のスクショや感染したログの写真（ログ自体は申請画面で提出できない）を送ったが支援されず。2度、問い合わせフォームで申請したが通らず。その件で問い合わせしても定型文でのみ返信される。どうやら自己解決の為に動いたユーザーへの支援をする気は無い、と思うくらいの対応。しかも噂程度でソースの確認などはしてませんが、影響力の大きいユーザーのみに支援してる可能性も。 ここでPC版の話を書くなって人もいるかもですが、ていうかいると思いますが明日は",
             "date": "2026-12-17T20:09:27.856Z",
-            "thumbsUp": 45
+            "thumbsUp": 47
           },
           {
             "id": "58efd065-e18c-40a0-ace2-5178effa7126",
@@ -12536,7 +12582,7 @@
             "score": 1,
             "text": "先週のアプデ後からログインしても全然ロードから進まない。 再度インストールしてもログインし直しても全然変わらないまま。 アリーナのバグ修整で一次的なものだろうと思っていたが、1週間近くログイン出来ない上にXでの公式アナウンスも全然無い。 ゲーム中の名前を適当に付けたせいで名前覚えてないけど、せめて衣装に課金した分は返して欲しい…",
             "date": "2026-12-15T14:17:28.249Z",
-            "thumbsUp": 8
+            "thumbsUp": 9
           },
           {
             "id": "453612e8-b151-48b5-ac00-7620fca95aaa",
@@ -12577,10 +12623,18 @@
             "text": "長く続けるには無理ですね。初心者または暇潰しにやってる自分みたいなのはガチ勢の人のせいでアリーナ絶体勝てないしつまらない。共闘とかなら助けてもらえるのかも知れないけど？足手まといで厄介者扱いされるのがオチ優しい世界ではないから限定キャラ当てても嬉しくない。",
             "date": "2026-12-14T01:56:58.791Z",
             "thumbsUp": 0
+          },
+          {
+            "id": "cdcc84e2-48d1-45b5-9ae9-d0715bb34eda",
+            "userName": "グリムリーパー",
+            "score": 4,
+            "text": "ガチャが酷くなりましたね。なかなか当たらない上に当たっても完凸キャラか倉庫行きのキャラしか来ません。モールドもゴミばかりで、やる気が失せて来ました。共同作戦も初心者とマッチングしまくりで火力も出ません。マッチングした相手を選ぶかどうか選択出来る様にして欲しいですね。",
+            "date": "2026-12-13T18:31:17.294Z",
+            "thumbsUp": 36
           }
         ],
         "reviewVelocity": {
-          "perDay": 2.7,
+          "perDay": 2.8,
           "span": 11
         },
         "monthlyHistory": [
@@ -12738,18 +12792,18 @@
           },
           {
             "month": "2026-12",
-            "score": 4.572407,
-            "ratings": 631230,
-            "reviews": 14001,
+            "score": 4.5728726,
+            "ratings": 631323,
+            "reviews": 14002,
             "histogram": {
-              "1": 26638,
-              "2": 6151,
-              "3": 23588,
-              "4": 97710,
-              "5": 477131
+              "1": 26598,
+              "2": 6126,
+              "3": 23589,
+              "4": 97679,
+              "5": 477319
             },
             "reviewVelocity": {
-              "perDay": 2.7,
+              "perDay": 2.8,
               "span": 11
             },
             "version": "154.8.6",
@@ -19697,30 +19751,46 @@
         "store_id": "com.YostarJP.BlueArchive",
         "appInfo": {
           "title": "ブルーアーカイブ",
-          "score": 3.0493412,
-          "ratings": 40224,
-          "reviews": 12500,
+          "score": 3.0482955,
+          "ratings": 40228,
+          "reviews": 12501,
           "installs": "1,000,000+",
           "developer": "Yostar, Inc.",
           "updated": 1797504740000,
           "version": "1.76.488433",
           "recentChanges": "・表示ミス及び軽微な不具合の修正",
           "histogram": {
-            "1": 16791,
+            "1": 16799,
             "2": 1890,
-            "3": 1828,
-            "4": 1963,
-            "5": 17747
+            "3": 1838,
+            "4": 1962,
+            "5": 17733
           }
         },
         "recentReviews": [
+          {
+            "id": "6cf95a62-8227-4c53-a1a2-10f1207545b2",
+            "userName": "Joe Gillian",
+            "score": 3,
+            "text": "2026.12.23のアプデで追加された育成要素が、かつてないインフレだった…廃課金との格差がこれまでの比ではないほど拡がり、手持ちが揃っていない、育成が追いつかないライト層は完全に置いてきぼりになる。運営が変わった途端ユーザーに冷水を浴びせる行為。世界観やストーリーは良く、のんびりキャラクターを愛でるだけで良かったのに。",
+            "date": "2026-12-26T23:09:15.763Z",
+            "thumbsUp": 2
+          },
+          {
+            "id": "28a8939b-ad7a-4ac2-915e-5e7243d9e5db",
+            "userName": "フラン",
+            "score": 1,
+            "text": "何か急に音が出なくなるんですけど、バグですか？",
+            "date": "2026-12-26T10:43:42.885Z",
+            "thumbsUp": 39
+          },
           {
             "id": "5d3da417-0e11-4300-93f4-604315cf7ea7",
             "userName": "ミカル",
             "score": 1,
             "text": "いいですか皆さん。これはストーリーとキャラを楽しむゲームです。なのでストーリーだけ見とけば十分です。 逆にゲーム本編は死ぬほど面白くないんで、他の本編おもろいゲームやりましょう。仮に総力戦とかでトップ入りたいとか言って、今年の夏の炎上くらいから運営擁護してる奴は、言い方悪くなりますが頭イカれてるんで、そういう奴なんだなと思って無視しましょう！ とにかくストーリーとキャラを楽しんだらpixivへレッツゴー！そして気に入ったキャラがいたらリアルグッズを買おう！ 何が言いたいかというと、こんなゲームのガチャに課金するくらいだったらブルアカのリアルグッズを買え！",
             "date": "2026-12-25T16:08:05.321Z",
-            "thumbsUp": 30
+            "thumbsUp": 32
           },
           {
             "id": "bbc3067d-35ee-4b50-8e55-f7e0f26cd268",
@@ -19728,7 +19798,7 @@
             "score": 1,
             "text": "最近深層相談なるコンテンツが正式実装されたが呆れた、これ制約解除決戦の焼き直しですよね?強化要素は既存のものに毛が生えた程度なのに既存の似たコンテンツと違ってスタミナを消費するというスタミナ買わせたいだけの機能。キャラ一人を最後まで強化するのに約6000～8000のスタミナが必要となる。1週間分でお釣りがくると書けば聞こえが良いがおおよそのスケジュールとして月1は必ずイベント開催があり、イベントがない時でも何かしら報酬2倍が来るサイクルになっている、つまり他に回す余裕がないのである。また実装済みの強化要素と違って強化ルートが1本道で、いらない強化にもコストを払わないといけない作りなのも心証が悪",
             "date": "2026-12-25T09:41:06.201Z",
-            "thumbsUp": 79
+            "thumbsUp": 85
           },
           {
             "id": "29fa0835-40d2-4031-b118-8a873a9de382",
@@ -19744,7 +19814,7 @@
             "score": 2,
             "text": "ゲームはどうでもいいけどお金稼がせて頂けるコンテンツはありがたい！これからも頑張ってくれや！",
             "date": "2026-12-25T05:55:57.763Z",
-            "thumbsUp": 42
+            "thumbsUp": 45
           },
           {
             "id": "105f556f-3676-4abd-99a9-20afd2b4a06e",
@@ -19752,7 +19822,7 @@
             "score": 3,
             "text": "楽しいゲームでした。長いこと遊ばせていただきました。ありがとうございました。",
             "date": "2026-12-24T22:34:33.181Z",
-            "thumbsUp": 3
+            "thumbsUp": 4
           },
           {
             "id": "652f4ca5-b8d8-4282-a4ca-6053271d9e65",
@@ -19768,7 +19838,7 @@
             "score": 1,
             "text": "導入された深層相談が酷すぎてどうにもなりません。 引退します。これから始める方へ、最低1年はプレイしないとロクに育成すらできませんし深層相談で更に悪化しました。 課金プラス膨大な時間必要とするゲームです。",
             "date": "2026-12-24T11:09:15.685Z",
-            "thumbsUp": 7
+            "thumbsUp": 9
           },
           {
             "id": "7bddd43f-a334-472f-9473-0a670212a14d",
@@ -19824,7 +19894,7 @@
             "score": 3,
             "text": "何とか、軽くならないですかね。 あと、どういうわけかアプリ起動時からしばらくは平気なのに途中でなんの前触れもなく音が消えてしまいます。 12/23（水）のアップデートからです。 他のアプリでは平気なのでスマホでの不具合ではなさそうです。 せっかく、モモトークで声を聞ける機能が付いたのに、聞こえなくなって残念です。 私のせいの不具合なのか、バグなのか分かりません。 ご対応をお願い申し上げたいです",
             "date": "2026-12-23T14:53:22.510Z",
-            "thumbsUp": 15
+            "thumbsUp": 16
           },
           {
             "id": "0cabbb90-c9fe-4745-b522-2d1ce7a163c4",
@@ -19912,7 +19982,7 @@
             "score": 1,
             "text": "広げた風呂敷を畳まず、既存キャラの深掘りを後回しにしながら、登場どころか名前すら出てなかったようなぽっと出の実装が頻発している。 スキン販売するでもない中、無計画に既存キャラの別衣装を登場させ、実装することもなく使い捨てのように眠らせることが多く、ストーリー内でしか見られない衣装も多々ありキャラゲーにあるまじき仕打ちをよく目にする。 ゲーム面について、競技としてはタイムアタックしかないのに対し、そもそも育成上限が低く新米であっても容易に追いつけるため、古参が新米と変わらない土俵でパチンコをするという、積み重ねなど大して存在しない酷いゲーム体験を味わうこととなる。盆栽ゲーは既に過去。 “好きな子",
             "date": "2026-12-20T15:56:21.435Z",
-            "thumbsUp": 57
+            "thumbsUp": 59
           },
           {
             "id": "0a91a74e-828f-477b-bd44-618624d4d5d4",
@@ -19928,15 +19998,7 @@
             "score": 1,
             "text": "PC前に貼り付けるニートと転売ヤーのイベント楽しんでください😅　 時間管理がめちゃめちゃめんどくさい、こまめなログインが要求される 4時から清算中とか要ります？ 大決戦とか作業を最小化するには火曜日の4:00〜水曜日の3:59にクリアする必要があるが、だんだんバカらしくなって攻略自体に匙を投げる 必要性を感じず、1日のうちブルアカが占める時間が日に日に減っていく 時間管理普通に負担なんだよね、ブルアカ中心に生活できるわけない",
             "date": "2026-12-20T09:22:24.507Z",
-            "thumbsUp": 27
-          },
-          {
-            "id": "7c738a10-f6c5-424b-82fa-a8b2f3937f6b",
-            "userName": "ななしのごんべえ",
-            "score": 5,
-            "text": "韓国人運営は日本人アカウントへのセキュリティ対策費を一切投じない（LINEやNHKで日本人のアカウントだけ個人情報流出してるのはこのため）のがデフォルトなので個人情報漏れが気になるなら、触らぬキムチに憂い無しだよ。",
-            "date": "2026-12-20T06:21:47.376Z",
-            "thumbsUp": 32
+            "thumbsUp": 28
           },
           {
             "id": "c963f748-d38e-474e-a0fb-c3fc38486588",
@@ -19945,19 +20007,11 @@
             "text": "前から存在を知っており、今で始めて半年が経ちます。最終章で大泣きし、ガチャで神引きをし…本当に楽しいゲームに出会えたなと思いました。ガチャを引くための青輝石が集めづらい時はありますが、公式からのプレゼントやメンテナンスでの配布がとてもありがたいためストレスなくプレイできます。最後になりましたが、ありがとうブルーアーカイブ！アロナはもっと星3生徒を当てやすくしといて！",
             "date": "2026-12-20T02:26:14.696Z",
             "thumbsUp": 9
-          },
-          {
-            "id": "82435774-d974-4d86-9e50-1c2f8177b195",
-            "userName": "にぎわん",
-            "score": 1,
-            "text": "うん。なんか普通についていけない。ヨースターがとか関係なしに。もうどのゲームもつまらない。ミカは大好きです。5年間ありがとうございました。応援してます。がんばれ！",
-            "date": "2026-12-19T17:12:10.915Z",
-            "thumbsUp": 15
           }
         ],
         "reviewVelocity": {
-          "perDay": 5,
-          "span": 6
+          "perDay": 4.4,
+          "span": 7
         },
         "monthlyHistory": [
           {
@@ -20114,19 +20168,19 @@
           },
           {
             "month": "2026-12",
-            "score": 3.0493412,
-            "ratings": 40224,
-            "reviews": 12500,
+            "score": 3.0482955,
+            "ratings": 40228,
+            "reviews": 12501,
             "histogram": {
-              "1": 16791,
+              "1": 16799,
               "2": 1890,
-              "3": 1828,
-              "4": 1963,
-              "5": 17747
+              "3": 1838,
+              "4": 1962,
+              "5": 17733
             },
             "reviewVelocity": {
-              "perDay": 5,
-              "span": 6
+              "perDay": 4.4,
+              "span": 7
             },
             "version": "1.76.488433",
             "recentChanges": "・表示ミス及び軽微な不具合の修正"
@@ -28112,70 +28166,70 @@
           "appId": "com.aniplex.fategrandorder",
           "title": "Fate/Grand Order",
           "developer": "Aniplex Inc.",
-          "score": 3.6888502
+          "score": 3.6894042
         },
         {
           "rank": 2,
           "appId": "com.elementagames.silverpalace.google",
           "title": "白銀の城",
           "developer": "Elementa Games",
-          "score": 4.1358023
+          "score": 4.119403
         },
         {
           "rank": 3,
-          "appId": "jp.mbga.a12016007.lite",
-          "title": "グランブルーファンタジー",
-          "developer": "mobage",
-          "score": 3.8593376
-        },
-        {
-          "rank": 4,
           "appId": "com.hottagames.nte",
           "title": "NTE: Neverness to Everness",
           "developer": "N2E",
-          "score": 4.5630198
+          "score": 4.5611463
+        },
+        {
+          "rank": 4,
+          "appId": "jp.mbga.a12016007.lite",
+          "title": "グランブルーファンタジー",
+          "developer": "mobage",
+          "score": 3.8591619
         },
         {
           "rank": 5,
           "appId": "com.YostarJP.BlueArchive",
           "title": "ブルーアーカイブ",
           "developer": "Yostar, Inc.",
-          "score": 3.0493412
+          "score": 3.0482955
         },
         {
           "rank": 6,
           "appId": "com.proximabeta.nikke",
           "title": "勝利の女神：NIKKE",
           "developer": "Level Infinite",
-          "score": 4.572407
+          "score": 4.5728726
         },
         {
           "rank": 7,
-          "appId": "com.square_enix.android_googleplay.dqwalkj",
-          "title": "ドラゴンクエストウォーク",
-          "developer": "SQUARE ENIX Co.,Ltd.",
-          "score": 3.5430114
-        },
-        {
-          "rank": 8,
           "appId": "com.bilibili.trickcal",
           "title": "トリッカル・もちもちほっペ大作戦",
           "developer": "BILIBILI",
-          "score": 4.611283
+          "score": 4.6083593
+        },
+        {
+          "rank": 8,
+          "appId": "com.square_enix.android_googleplay.dqwalkj",
+          "title": "ドラゴンクエストウォーク",
+          "developer": "SQUARE ENIX Co.,Ltd.",
+          "score": 3.5433161
         },
         {
           "rank": 9,
+          "appId": "com.sega.persona5.the.phantomx.jp",
+          "title": "P5X ペルソナ５: The Phantom X",
+          "developer": "SEGA CORPORATION",
+          "score": 3.8440065
+        },
+        {
+          "rank": 10,
           "appId": "jp.glee.girl",
           "title": "放置少女 - 百花繚乱の萌姫たち",
           "developer": "C4 Connect Inc.",
           "score": 3.9794464
-        },
-        {
-          "rank": 10,
-          "appId": "com.sega.persona5.the.phantomx.jp",
-          "title": "P5X ペルソナ５: The Phantom X",
-          "developer": "SEGA CORPORATION",
-          "score": 3.8319871
         },
         {
           "rank": 11,
@@ -28189,63 +28243,63 @@
           "appId": "jp.boi.mementomori.android",
           "title": "メメントモリ",
           "developer": "Bank of Innovation, Inc.",
-          "score": 4.4865446
+          "score": 4.489527
         },
         {
           "rank": 13,
+          "appId": "com.bandainamcoent.tensuramrkrelease",
+          "title": "転生したらスライムだった件 魔王と竜の建国譚 まおりゅう",
+          "developer": "Bandai Namco Entertainment Inc.",
+          "score": 4.3211627
+        },
+        {
+          "rank": 14,
           "appId": "com.HoYoverse.Nap",
           "title": "ゼンレスゾーンゼロ",
           "developer": "COGNOSPHERE PTE. LTD.",
           "score": 3.2713568
         },
         {
-          "rank": 14,
+          "rank": 15,
           "appId": "com.netmarble.nanatsunotaizai",
           "title": "七つの大罪 光と闇の交戦 : グラクロ",
           "developer": "Netmarble",
-          "score": 4.1791024
-        },
-        {
-          "rank": 15,
-          "appId": "com.Yostar.AzurpromiliaJP",
-          "title": "アズールプロミリア",
-          "developer": "Yostar Limited.",
-          "score": 3.7337663
+          "score": 4.179402
         },
         {
           "rank": 16,
-          "appId": "com.bandainamcoent.tensuramrkrelease",
-          "title": "転生したらスライムだった件 魔王と竜の建国譚 まおりゅう",
-          "developer": "Bandai Namco Entertainment Inc.",
-          "score": 4.322169
+          "appId": "com.Yostar.AzurpromiliaJP",
+          "title": "アズールプロミリア",
+          "developer": "Yostar Limited.",
+          "score": 3.823077
         },
         {
           "rank": 17,
           "appId": "jp.konami.suikoden.starleap",
           "title": "幻想水滸伝 STAR LEAP",
           "developer": "KONAMI",
-          "score": 3.827221
+          "score": 3.8333333
         },
         {
           "rank": 18,
           "appId": "jp.co.drecom.wizardry.daphne",
           "title": "Wizardry Variants Daphne",
           "developer": "株式会社ドリコム",
-          "score": 4.2451005
+          "score": 4.248849
         },
         {
           "rank": 19,
           "appId": "com.smilegate.chaoszero.stove.google",
           "title": "カオスゼロナイトメア",
           "developer": "Smilegate, Inc.",
-          "score": 4.4739842
+          "score": 4.4764957
         },
         {
           "rank": 20,
           "appId": "jp.hpgames.Nexus",
           "title": "シノビNEXUS ー閃乱カグラー (シノネク)",
           "developer": "HONEY PARADE GAMES Inc.",
-          "score": 2.7876713
+          "score": 2.7225807
         }
       ],
       "top_free": [
@@ -28254,139 +28308,139 @@
           "appId": "com.elementagames.silverpalace.google",
           "title": "白銀の城",
           "developer": "Elementa Games",
-          "score": 4.1358023
+          "score": 4.119403
         },
         {
           "rank": 2,
           "appId": "jp.colopl.qawiz",
           "title": "クイズアクションRPG ウィズジェネレーション",
           "developer": "COLOPL, Inc.",
-          "score": 3.7132354
+          "score": 3.6827586
         },
         {
           "rank": 3,
-          "appId": "com.zigzagame.tokyodebunker",
-          "title": "東京ディバンカー",
-          "developer": "ZigZaGame Inc.",
-          "score": 4.565382
+          "appId": "com.indexg.snkcoagp",
+          "title": "SNKクロスオーバー",
+          "developer": "INDEXG LIMITED",
+          "score": 3.8699186
         },
         {
           "rank": 4,
           "appId": "jp.konami.suikoden.starleap",
           "title": "幻想水滸伝 STAR LEAP",
           "developer": "KONAMI",
-          "score": 3.827221
+          "score": 3.8333333
         },
         {
           "rank": 5,
-          "appId": "com.indexg.snkcoagp",
-          "title": "SNKクロスオーバー",
-          "developer": "INDEXG LIMITED",
-          "score": 4.0434785
+          "appId": "com.zigzagame.tokyodebunker",
+          "title": "東京ディバンカー",
+          "developer": "ZigZaGame Inc.",
+          "score": 4.571519
         },
         {
           "rank": 6,
-          "appId": "jp.gungho.roia",
-          "title": "ラグナロク：アドベンチャーズ",
-          "developer": "GungHo Online Entertainment, Inc.",
-          "score": 4.2847223
-        },
-        {
-          "rank": 7,
-          "appId": "com.com2us.tougenanki.android.google.global.normal",
-          "title": "桃源暗鬼 Crimson Inferno",
-          "developer": "Com2uS",
-          "score": 4.216981
-        },
-        {
-          "rank": 8,
-          "appId": "com.sega.persona5.the.phantomx.jp",
-          "title": "P5X ペルソナ５: The Phantom X",
-          "developer": "SEGA CORPORATION",
-          "score": 3.8319871
-        },
-        {
-          "rank": 9,
           "appId": "com.multicastgames.butcher",
           "title": "Butcher Hero：放置系アクションRPG",
           "developer": "MULTICAST GAMES",
-          "score": 4.5310345
+          "score": 4.5660377
+        },
+        {
+          "rank": 7,
+          "appId": "jp.gungho.roia",
+          "title": "ラグナロク：アドベンチャーズ",
+          "developer": "GungHo Online Entertainment, Inc.",
+          "score": 4.2627735
+        },
+        {
+          "rank": 8,
+          "appId": "com.com2us.tougenanki.android.google.global.normal",
+          "title": "桃源暗鬼 Crimson Inferno",
+          "developer": "Com2uS",
+          "score": 4.075472
+        },
+        {
+          "rank": 9,
+          "appId": "com.sega.persona5.the.phantomx.jp",
+          "title": "P5X ペルソナ５: The Phantom X",
+          "developer": "SEGA CORPORATION",
+          "score": 3.8440065
         },
         {
           "rank": 10,
-          "appId": "com.mxdzz.jp.and",
-          "title": "キノコ伝説 x TVアニメ 『進撃の巨人』コラボ中",
-          "developer": "Joy Nice Games",
-          "score": 4.322594
-        },
-        {
-          "rank": 11,
           "appId": "com.h8games.littlefarmstory",
           "title": "リトルファームストーリー",
           "developer": "SayGames Ltd",
-          "score": 3.822669
+          "score": 3.8339484
         },
         {
-          "rank": 12,
-          "appId": "dovi.darkhero.survival",
-          "title": "ダークハンター：捕食進化RPG",
-          "developer": "Dovi Games",
-          "score": 4.698276
-        },
-        {
-          "rank": 13,
+          "rank": 11,
           "appId": "com.nexters.herowars",
           "title": "ヒーローウォーズ：アライアンス — 放置系ロールプレイング",
           "developer": "NEXTERS GLOBAL LTD",
-          "score": 4.329633
+          "score": 4.3344646
+        },
+        {
+          "rank": 12,
+          "appId": "com.mxdzz.jp.and",
+          "title": "キノコ伝説 x TVアニメ 『進撃の巨人』コラボ中",
+          "developer": "Joy Nice Games",
+          "score": 4.322767
+        },
+        {
+          "rank": 13,
+          "appId": "dovi.darkhero.survival",
+          "title": "ダークハンター：捕食進化RPG",
+          "developer": "Dovi Games",
+          "score": 4.6869564
         },
         {
           "rank": 14,
-          "appId": "jp.clyre.pjgs",
-          "title": "グリザイア 集結の百果",
-          "developer": "CLYRE",
-          "score": 3.8896103
+          "appId": "jp.dgeg.dragonegg2",
+          "title": "ドラゴンエッグ 仲間との出会い 友達対戦RPG",
+          "developer": "Rudel inc.",
+          "score": 3.88283
         },
         {
           "rank": 15,
-          "appId": "com.zigzagame.evertalefree",
-          "title": "エバーテイル",
-          "developer": "ZigZaGame Inc.",
-          "score": 4.3217373
+          "appId": "com.square_enix.android_googleplay.dqsgj",
+          "title": "ドラゴンクエストスマッシュグロウ ドラクエローグライトRPG",
+          "developer": "SQUARE ENIX Co.,Ltd.",
+          "score": 4.226898
         },
         {
           "rank": 16,
-          "appId": "com.genmugame.cedar",
-          "title": "コールサイン - KEDR：リアルタイム戦術",
-          "developer": "GENMUGAME CO., LTD.",
-          "score": 4.310606
+          "appId": "com.zigzagame.evertalefree",
+          "title": "エバーテイル",
+          "developer": "ZigZaGame Inc.",
+          "score": 4.3209257
         },
         {
           "rank": 17,
+          "appId": "com.genmugame.cedar",
+          "title": "コールサイン - KEDR：リアルタイム戦術",
+          "developer": "GENMUGAME CO., LTD.",
+          "score": 4.354839
+        },
+        {
+          "rank": 18,
           "appId": "com.kzndkds.wjdfjzd",
           "title": "鬼討ち剣士：日の呼吸",
           "developer": "Moyi UniConnect Technologie"
         },
         {
-          "rank": 18,
-          "appId": "jp.dgeg.dragonegg2",
-          "title": "ドラゴンエッグ 仲間との出会い 友達対戦RPG",
-          "developer": "Rudel inc.",
-          "score": 3.886503
-        },
-        {
           "rank": 19,
-          "appId": "com.vfives.gpjp",
-          "title": "ボロ剣勇者",
-          "developer": "OZOPLED",
-          "score": 3.8396227
-        },
-        {
-          "rank": 20,
           "appId": "com.kms.nexus",
           "title": "誰ガ為のアルケミスト ポートマスターズ",
           "developer": "株式会社KMS",
-          "score": 3.5384614
+          "score": 3.5660377
+        },
+        {
+          "rank": 20,
+          "appId": "jp.clyre.pjgs",
+          "title": "グリザイア 集結の百果",
+          "developer": "CLYRE",
+          "score": 3.8932927
         }
       ]
     },
@@ -28402,14 +28456,14 @@
         "id": "houchi-shoujo",
         "name": "放置少女",
         "collection": "top_grossing",
-        "rank": 9,
+        "rank": 10,
         "totalInList": 200
       },
       {
         "id": "afk-journey",
         "name": "AFK Journey",
         "collection": "top_grossing",
-        "rank": 162,
+        "rank": 138,
         "totalInList": 200
       },
       {
@@ -28430,108 +28484,33 @@
         "id": "memento-mori",
         "name": "メメントモリ",
         "collection": "top_free",
-        "rank": 24,
+        "rank": 25,
         "totalInList": 200
       },
       {
         "id": "houchi-shoujo",
         "name": "放置少女",
         "collection": "top_free",
-        "rank": 65,
+        "rank": 63,
         "totalInList": 200
       },
       {
         "id": "nikke",
         "name": "勝利の女神:NIKKE",
         "collection": "top_free",
-        "rank": 67,
+        "rank": 64,
         "totalInList": 200
       },
       {
         "id": "bluearchive",
         "name": "ブルーアーカイブ",
         "collection": "top_free",
-        "rank": 34,
+        "rank": 39,
         "totalInList": 200
       }
     ],
-    "fetched_at": "2026-12-27T01:06:01.080Z",
+    "fetched_at": "2026-12-28T01:49:38.061Z",
     "history": [
-      {
-        "date": "2026-05-31",
-        "positions": [
-          {
-            "id": "memento-mori",
-            "name": "メメントモリ",
-            "collection": "top_grossing",
-            "rank": 6,
-            "totalInList": 200
-          },
-          {
-            "id": "houchi-shoujo",
-            "name": "放置少女",
-            "collection": "top_grossing",
-            "rank": 8,
-            "totalInList": 200
-          },
-          {
-            "id": "afk-journey",
-            "name": "AFK Journey",
-            "collection": "top_grossing",
-            "rank": 88,
-            "totalInList": 200
-          },
-          {
-            "id": "nikke",
-            "name": "勝利の女神:NIKKE",
-            "collection": "top_grossing",
-            "rank": 3,
-            "totalInList": 200
-          },
-          {
-            "id": "bluearchive",
-            "name": "ブルーアーカイブ",
-            "collection": "top_grossing",
-            "rank": 4,
-            "totalInList": 200
-          },
-          {
-            "id": "memento-mori",
-            "name": "メメントモリ",
-            "collection": "top_free",
-            "rank": 17,
-            "totalInList": 200
-          },
-          {
-            "id": "houchi-shoujo",
-            "name": "放置少女",
-            "collection": "top_free",
-            "rank": 77,
-            "totalInList": 200
-          },
-          {
-            "id": "afk-journey",
-            "name": "AFK Journey",
-            "collection": "top_free",
-            "rank": 173,
-            "totalInList": 200
-          },
-          {
-            "id": "nikke",
-            "name": "勝利の女神:NIKKE",
-            "collection": "top_free",
-            "rank": 49,
-            "totalInList": 200
-          },
-          {
-            "id": "bluearchive",
-            "name": "ブルーアーカイブ",
-            "collection": "top_free",
-            "rank": 29,
-            "totalInList": 200
-          }
-        ]
-      },
       {
         "date": "2026-06-01",
         "positions": [
@@ -34667,29 +34646,97 @@
             "totalInList": 200
           }
         ]
+      },
+      {
+        "date": "2026-12-28",
+        "positions": [
+          {
+            "id": "memento-mori",
+            "name": "メメントモリ",
+            "collection": "top_grossing",
+            "rank": 12,
+            "totalInList": 200
+          },
+          {
+            "id": "houchi-shoujo",
+            "name": "放置少女",
+            "collection": "top_grossing",
+            "rank": 10,
+            "totalInList": 200
+          },
+          {
+            "id": "afk-journey",
+            "name": "AFK Journey",
+            "collection": "top_grossing",
+            "rank": 138,
+            "totalInList": 200
+          },
+          {
+            "id": "nikke",
+            "name": "勝利の女神:NIKKE",
+            "collection": "top_grossing",
+            "rank": 6,
+            "totalInList": 200
+          },
+          {
+            "id": "bluearchive",
+            "name": "ブルーアーカイブ",
+            "collection": "top_grossing",
+            "rank": 5,
+            "totalInList": 200
+          },
+          {
+            "id": "memento-mori",
+            "name": "メメントモリ",
+            "collection": "top_free",
+            "rank": 25,
+            "totalInList": 200
+          },
+          {
+            "id": "houchi-shoujo",
+            "name": "放置少女",
+            "collection": "top_free",
+            "rank": 63,
+            "totalInList": 200
+          },
+          {
+            "id": "nikke",
+            "name": "勝利の女神:NIKKE",
+            "collection": "top_free",
+            "rank": 64,
+            "totalInList": 200
+          },
+          {
+            "id": "bluearchive",
+            "name": "ブルーアーカイブ",
+            "collection": "top_free",
+            "rank": 39,
+            "totalInList": 200
+          }
+        ]
       }
     ]
   },
   "community": {
     "source": "Reddit (mock)",
-    "fetched_at": "2026-12-27T01:06:02.110Z",
+    "fetched_at": "2026-12-28T01:49:39.187Z",
     "posts": [
       {
         "id": "mock-0",
         "subreddit": "gachagaming",
         "title": "MementoMori の最新イベントについて",
-        "score": 113,
-        "numComments": 36,
-        "created": "2026-12-27T01:06:02.110Z",
+        "score": 71,
+        "numComments": 39,
+        "created": "2026-12-28T01:49:39.187Z",
         "keyword": "MementoMori"
       },
       {
         "id": "mock-1",
         "subreddit": "gachagaming",
         "title": "Memento Mori game の最新イベントについて",
-        "score": 77,
-        "numComments": 15,
-        "created": "2026-12-27T01:06:02.110Z",
+        "score": 114,
+        "numComments": 10,
+        "created": "2026-12-28T01:49:39.187Z",
         "keyword": "Memento Mori game"
       }
     ],
@@ -34704,19 +34751,6 @@
       }
     },
     "history": [
-      {
-        "date": "2026-10-11",
-        "stats": {
-          "totalPosts": 2,
-          "postsPerDay": 1.2,
-          "avgScore": 75,
-          "avgComments": 25,
-          "maxScore": 120,
-          "bySubreddit": {
-            "gachagaming": 2
-          }
-        }
-      },
       {
         "date": "2026-10-12",
         "stats": {
@@ -35093,100 +35127,253 @@
             "gachagaming": 2
           }
         }
+      },
+      {
+        "date": "2026-12-28",
+        "stats": {
+          "totalPosts": 2,
+          "postsPerDay": 1.2,
+          "avgScore": 75,
+          "avgComments": 25,
+          "maxScore": 120,
+          "bySubreddit": {
+            "gachagaming": 2
+          }
+        }
       }
     ]
   },
   "news": [
     {
-      "source": "GameSpark",
-      "title": "「激レアかしら！」検索してもすぐには出てこない貴重なファミコンカートリッジ発見。家庭と信用金庫をつないだ「通信カートリッジ」のひとつをたまたま入手したユーザー",
-      "link": "http://www.gamespark.jp/article/2026/12/27/176575.html",
-      "pubDate": "2026-12-27T01:00:04.000Z",
+      "source": "Inside",
+      "title": "「シナモロール」25周年記念トップスシリーズが、1月1日パシオスで発売！シナモンのいろいろな表情をデザイン、オンラインストア限定アイテムも用意",
+      "link": "http://www.inside-games.jp/article/2026/12/28/193437.html",
+      "pubDate": "2026-12-28T01:45:02.000Z",
       "summary": ""
     },
     {
       "source": "Inside",
-      "title": "騎空士なら一度は行きたい！巨大城門に実寸大の武器展示、オフィシャルキャストまで…「グラブルフェス2026」会場の魅力をお届け【フォトレポ】",
-      "link": "https://www.inside-games.jp/article/2026/12/27/193408.html",
-      "pubDate": "2026-12-27T00:45:02.000Z",
+      "title": "「HUNTER×HUNTER」デスクトップフィギュア第7弾！天空闘技場編からゴンVSヒソカや、ウイングによる”念”の説明など全6湯",
+      "link": "http://www.inside-games.jp/article/2026/12/28/193436.html",
+      "pubDate": "2026-12-28T01:30:03.000Z",
+      "summary": ""
+    },
+    {
+      "source": "4Gamer",
+      "title": "「大阪ゲームダンジョン2」，作り手たちの年末。Nextフェス中止に悩む人，むしろ好機と見る人。東京の出展枠争いから，3日前に作り始めたゲーム，知事への感謝まで",
+      "link": "https://www.4gamer.net/games/070/G107048/20261228001/",
+      "pubDate": "2026-12-28T01:30:00.000Z",
+      "summary": "2026年12月26日にマイドームおおさかで開催された「大阪ゲームダンジョン2」の会場レポートをお届けしよう。なぜ大阪に出展したのか，中止になった2月のSteamNextフェスをどう見ているのか。聞いたお話や気になったタイトルを紹介しよう。"
+    },
+    {
+      "source": "Inside",
+      "title": "ユニクロで「ハリー・ポッター」コラボUT登場！ホグワーツの各寮やエンブレムなど、魔法世界を表現したTシャツ全6種",
+      "link": "http://www.inside-games.jp/article/2026/12/28/193435.html",
+      "pubDate": "2026-12-28T01:15:03.000Z",
       "summary": ""
     },
     {
       "source": "Inside",
-      "title": "懐かしさあふれる！1996年発売のポケモンキッズが復刻販売、「ピカチュウ」「リザードン」など全11種",
-      "link": "https://www.inside-games.jp/article/2026/12/27/193407.html",
-      "pubDate": "2026-12-27T00:30:03.000Z",
+      "title": "【コスプレ】まさに百花繚乱！『NIKKE』『アズールプロミア』など、冬コミで輝く美女レイヤーをプレイバック",
+      "link": "http://www.inside-games.jp/article/2026/12/28/193434.html",
+      "pubDate": "2026-12-28T01:00:03.000Z",
       "summary": ""
     },
     {
       "source": "Inside",
-      "title": "「νガンダム」や「サザビー」、合体で完成する「ナイチンゲール」まで！食玩プラモ「MOBILITY JOINT GUNDAM」第13弾が激アツ",
-      "link": "https://www.inside-games.jp/article/2026/12/27/193406.html",
-      "pubDate": "2026-12-27T00:15:02.000Z",
+      "title": "ガシャポン『パラッパラッパー』の仲間たちがめじるしアクセサリーに！主人公・パラッパをはじめ、チョップチョップ マスター オニオン含む全5種",
+      "link": "http://www.inside-games.jp/article/2026/12/28/193433.html",
+      "pubDate": "2026-12-28T00:45:03.000Z",
       "summary": ""
     },
     {
       "source": "Inside",
-      "title": "『ポケモンZA』激レアな色違いイベルタル/ゼルネアスがもらえる「あいことば」公開中！『ぽこ あ』にも特典アリ",
-      "link": "https://www.inside-games.jp/article/2026/12/27/193405.html",
-      "pubDate": "2026-12-27T00:00:03.000Z",
+      "title": "しまむら・アベイルで「サンリオキャラクターズ」グッズが1月1日発売！ハローキティたちの「いちごアート」が可愛いバッグ類はじめ、豊富なデザイン",
+      "link": "http://www.inside-games.jp/article/2026/12/28/193432.html",
+      "pubDate": "2026-12-28T00:30:03.000Z",
       "summary": ""
     },
     {
-      "source": "GameSpark",
-      "title": "敵も味方もノリノリでキルしちゃう『デモンズナイトフィーバー』プレイレポ/名越稔洋氏11か月ぶりにX投稿で注目集まる/『SEKIRO』アニメ映画が“実は編集版だった”ため製作委員会が謝罪【週刊スパラン12/18～】",
-      "link": "http://www.gamespark.jp/article/2026/12/27/176574.html",
-      "pubDate": "2026-12-27T00:00:03.000Z",
-      "summary": ""
-    },
-    {
-      "source": "Inside",
-      "title": "『ポケモン』マンホール蓋「ポケふた」がピンバッジになった！ピカチュウを中心とした”横浜市”など計17種",
-      "link": "https://www.inside-games.jp/article/2026/12/27/193404.html",
-      "pubDate": "2026-12-26T23:30:03.000Z",
-      "summary": ""
+      "source": "4Gamer",
+      "title": "Access Accepted第884回：海外ゲーム通ならプレイしておくべき2026年のタイトル10選",
+      "link": "https://www.4gamer.net/games/036/G003691/20261225038/",
+      "pubDate": "2026-12-27T23:20:00.000Z",
+      "summary": "2026年も残りわずかとなった。海外ゲーム産業の動向を伝えてきた本連載も，これが年内最後の掲載だ。今年は「グランド・セフト・オートVI」が歴史的な成功を収める一方，生成AIの活用など，ゲーム制作の在り方にも大きな変化が見られた。恒例の年末企画として，今後のゲームデザインや市場の動向を読み解くうえで触れておきたい海外産の10作品を紹介しておこう。"
     },
     {
       "source": "Inside",
-      "title": "「ちいかわベーカリー」がチャームになった！パンの質感や焼き色までこだわって再現した「うさぎパン」など全10種",
-      "link": "https://www.inside-games.jp/article/2026/12/27/193403.html",
-      "pubDate": "2026-12-26T23:10:02.000Z",
-      "summary": ""
-    },
-    {
-      "source": "Inside",
-      "title": "【コスプレ】網タイツの花嫁『NIKKE』マリアン、『原神』やブラマジガールなど眩しい美脚が集結！スタイル抜群な台湾美女レイヤー6選【写真25枚】",
-      "link": "https://www.inside-games.jp/article/2026/12/27/193402.html",
-      "pubDate": "2026-12-26T23:00:03.000Z",
-      "summary": ""
-    },
-    {
-      "source": "Inside",
-      "title": "チョコボックス「たまごっち」が可愛い！パッケージ風ボックス入りフィギュアチャーム全11種",
-      "link": "https://www.inside-games.jp/article/2026/12/27/193401.html",
-      "pubDate": "2026-12-26T22:30:02.000Z",
-      "summary": ""
-    },
-    {
-      "source": "Inside",
-      "title": "ユニクロの『ファイナルファンタジー』コラボUTが胸アツ！歴代主人公のドット絵やアイテムなど、40周年を記念したラインナップ",
-      "link": "https://www.inside-games.jp/article/2026/12/27/193400.html",
-      "pubDate": "2026-12-26T22:00:02.000Z",
-      "summary": ""
-    },
-    {
-      "source": "Inside",
-      "title": "なんというハイレグ！「楽園追放」アンジェラの1/6フィギュアから目が離せない",
-      "link": "https://www.inside-games.jp/article/2026/12/27/193399.html",
-      "pubDate": "2026-12-26T21:10:03.000Z",
+      "title": "【コスプレ】まるで実写版な「薬屋」猫猫が可愛すぎ！クールな美脚の『崩スタ』カフカなど「アコスタ池袋」美女レイヤー10選【写真45枚】",
+      "link": "http://www.inside-games.jp/article/2026/12/28/193431.html",
+      "pubDate": "2026-12-27T23:00:03.000Z",
       "summary": ""
     },
     {
       "source": "GameSpark",
-      "title": "【3,200円→0円】シンプル操作の高評価リズムADV『UNBEATABLE』ホリデーセール中のEpic Gamesストアにて12月27日まで",
-      "link": "http://www.gamespark.jp/article/2026/12/27/176573.html",
-      "pubDate": "2026-12-26T16:06:06.000Z",
+      "title": "老舗エロゲメーカー・アリスソフト、2027年に新企画の発表へ―「大きなものから小さなものまで」複数進行中",
+      "link": "http://www.gamespark.jp/article/2026/12/28/176591.html",
+      "pubDate": "2026-12-27T23:00:02.000Z",
       "summary": ""
+    },
+    {
+      "source": "GameSpark",
+      "title": "歯ブラシ1本で月を丸ごと大掃除する『Moon Sweepers』200万本突破！友人と2人でつくったゲームが大ヒット",
+      "link": "http://www.gamespark.jp/article/2026/12/28/176590.html",
+      "pubDate": "2026-12-27T22:48:05.000Z",
+      "summary": ""
+    },
+    {
+      "source": "4Gamer",
+      "title": "4Gamerの1週間を振り返る「Weekly 4Gamer」，2026年12月21日〜12月27日",
+      "link": "https://www.4gamer.net/games/040/G004099/20261227002/",
+      "pubDate": "2026-12-27T22:00:00.000Z",
+      "summary": "ジングルベルが鳴り響いた2026年12月21日〜12月27日，4Gamerに掲載された記事は238本でした。年内最後となるWeekly4Gamerですが，先週もいつものようにたくさんの記事が掲載されました。なので，こちらも負けずに4Gamerと世界のゲーム業界の1週間を振り返りますよ。"
+    },
+    {
+      "source": "AUTOMATON",
+      "title": "だまし絵パズル『モニュメントバレー3』24時間限定で無料配布中、Epic Gamesストアにて。定価1460円の高評価ゲーム",
+      "link": "https://automaton-media.com/articles/newsjp/20261228-487419/",
+      "pubDate": "Sun, 27 Dec 2026 16:00:08 +0000",
+      "summary": "Epic Gamesストアにて12月28日、『UNBEATABLE』の無料配布が開始された。配布期間は12月29日午前1時まで。"
+    },
+    {
+      "source": "GameSpark",
+      "title": "【1,460円→0円】高評価パズル・アドベンチャー『Monument Valley 3（モニュメントバレー 3）』ホリデーセール中のEpic Gamesストアにて12月28日まで",
+      "link": "http://www.gamespark.jp/article/2026/12/28/176589.html",
+      "pubDate": "2026-12-27T16:00:03.000Z",
+      "summary": ""
+    },
+    {
+      "source": "Inside",
+      "title": "『勝利の女神：NIKKE』新ニケ「ドロシー：ゴッデス」に“最大115回”の無料募集、新たな「宝もの」に「レイドラッシュと、新春アップデートがアツい！【配信番組まとめ】",
+      "link": "http://www.inside-games.jp/article/2026/12/27/193430.html",
+      "pubDate": "2026-12-27T14:00:03.000Z",
+      "summary": ""
+    },
+    {
+      "source": "Inside",
+      "title": "【コスプレ】スレンダーな美ボディで女神のような立ち姿が眩しすぎる！台湾美女レイヤーが魅せる『リバース：1999』37の気品がすごい【写真7枚】",
+      "link": "http://www.inside-games.jp/article/2026/12/27/193429.html",
+      "pubDate": "2026-12-27T13:00:11.000Z",
+      "summary": ""
+    },
+    {
+      "source": "Inside",
+      "title": "『アナザーエデン』オルレイア（CV：和氣あず未）のES「フレイヤ」登場＆ナギが星導覚醒！合計101回出逢えるキャンペーンも1月1日から開催",
+      "link": "http://www.inside-games.jp/article/2026/12/27/193428.html",
+      "pubDate": "2026-12-27T13:00:08.000Z",
+      "summary": ""
+    },
+    {
+      "source": "GameSpark",
+      "title": "布川敏和が刑事、杉本彩が謎の美女！返還前の90年代香港で撮ったサターン実写ADV『ワンチャイコネクション』【特集】",
+      "link": "http://www.gamespark.jp/article/2026/12/27/176588.html",
+      "pubDate": "2026-12-27T11:00:03.000Z",
+      "summary": ""
+    },
+    {
+      "source": "GameSpark",
+      "title": "『Beatblock』はなぜ話題に？音ゲーなのに「押す」より「合わせる」！【特集】",
+      "link": "http://www.gamespark.jp/article/2026/12/27/176587.html",
+      "pubDate": "2026-12-27T10:30:03.000Z",
+      "summary": ""
+    },
+    {
+      "source": "AUTOMATON",
+      "title": "ゲームの「万人受けするかわからない、でも自分は好きすぎる要素」オブザイヤー。AUTOMATONライター陣が選ぶ、2026年屈指の“偏愛ポイント”",
+      "link": "https://automaton-media.com/articles/columnjp/20261227-487381/",
+      "pubDate": "Sun, 27 Dec 2026 10:18:41 +0000",
+      "summary": "本稿では、年末企画第2弾としてAUTOMATONライター陣が「個人的に好きすぎてどうしても伝えたい要素」をピックアップ。"
+    },
+    {
+      "source": "GameSpark",
+      "title": "シューティングゲームは反射神経だけじゃない！弾避けからパターン構築まで、上達のための基本テクニックを図解で解説【特集】",
+      "link": "http://www.gamespark.jp/article/2026/12/27/176586.html",
+      "pubDate": "2026-12-27T10:00:03.000Z",
+      "summary": ""
+    },
+    {
+      "source": "GameSpark",
+      "title": "DECOの名作が収録！『ウルフファング・スカルファング サターントリビュート Boosted』は骨太ACT/STGを遊びやすくするサポートも充実【ゲムスパロボゲーカタログ】",
+      "link": "http://www.gamespark.jp/article/2026/12/27/176585.html",
+      "pubDate": "2026-12-27T09:30:02.000Z",
+      "summary": ""
+    },
+    {
+      "source": "GameSpark",
+      "title": "『NIKKE』PCランチャーの一部機能に“管理外ドメイン”が使われていた問題の対応完了を発表―実際の脅威は確認されず。ランチャー再起動を",
+      "link": "http://www.gamespark.jp/article/2026/12/27/176584.html",
+      "pubDate": "2026-12-27T09:29:46.000Z",
+      "summary": ""
+    },
+    {
+      "source": "AUTOMATON",
+      "title": "『白銀の城』のストーリーがめちゃくちゃよかった。一夜限りの『VA-11 Hall-A』10周年記念ライブは暖かかった。今週のゲーミング",
+      "link": "https://automaton-media.com/articles/now-gaming/20261227-487383/",
+      "pubDate": "Sun, 27 Dec 2026 09:24:51 +0000",
+      "summary": "Now Gamingは毎週日曜日、各ライターがその週にプレイしたゲームについて、ゆるく書きちらすコーナーです。576回目です。"
+    },
+    {
+      "source": "GameSpark",
+      "title": "『GTA III』にほとんど関わっていない初期『GTA』の開発陣はどこへ行ったのか？―幻の続編と、もうひとつの『GTA』の可能性【コラム】",
+      "link": "http://www.gamespark.jp/article/2026/12/27/176583.html",
+      "pubDate": "2026-12-27T09:00:03.000Z",
+      "summary": ""
+    },
+    {
+      "source": "GameSpark",
+      "title": "【吉田輝和の絵日記】詰んでる勇者パーティの中から救えるのはただ一人だけ。高湿度・激重感情RPG『勇者パーティはぜんめつしました。』",
+      "link": "http://www.gamespark.jp/article/2026/12/27/176582.html",
+      "pubDate": "2026-12-27T08:45:03.000Z",
+      "summary": ""
+    },
+    {
+      "source": "AUTOMATON",
+      "title": "『白銀の城』の真面目系アシスタント「アシュリー」の“隠しボイス”が複数確認され話題に。ゆかりのスポット訪問で明かされる想い",
+      "link": "https://automaton-media.com/articles/newsjp/20261227-487373/",
+      "pubDate": "Sun, 27 Dec 2026 07:47:19 +0000",
+      "summary": "『白銀の城』の登場人物「アシュリー」について、特定条件で聞くことのできる“隠しボイス”が次々と報告され、注目を集めている。"
+    },
+    {
+      "source": "AUTOMATON",
+      "title": "『アイドルマスター ミリオンライブ！ シアターデイズ（ミリシタ）』いきなり緊急メンテ実施。現在も継続中、終了時刻は未定",
+      "link": "https://automaton-media.com/articles/newsjp/20261227-487367/",
+      "pubDate": "Sun, 27 Dec 2026 06:48:03 +0000",
+      "summary": "バンダイナムコエンターテインメントは12月26日、『アイドルマスター ミリオンライブ！ シアターデイズ』にて緊急メンテナンスを開始。本稿公開時点でも継続中だ。"
+    },
+    {
+      "source": "AUTOMATON",
+      "title": "『勝利の女神：NIKKE』公式PCランチャーが「管理外のドメイン」につながる現象発生、運営はさっそく調査対応へ。現時点では、セキュリティ上の脅威は確認されず",
+      "link": "https://automaton-media.com/articles/newsjp/20261227-487361/",
+      "pubDate": "Sun, 27 Dec 2026 06:23:36 +0000",
+      "summary": "『勝利の女神：NIKKE』の公式PCランチャーにおいて、一部機能で使用しているドメインのひとつが、運営の管理下にないと明らかになった。なお現時点では、セキュリティ上の脅威は確認されていないという。"
+    },
+    {
+      "source": "AUTOMATON",
+      "title": "雪の降る夜、少年たちは学校に火を放つ。記憶のかけらが繋がって、ふたりの“危うい関係”が描かれる短編ノベルゲーム『A Personal Winter』をもう遊んだか",
+      "link": "https://automaton-media.com/articles/special-column/20261227-487352/",
+      "pubDate": "Sun, 27 Dec 2026 06:05:58 +0000",
+      "summary": "『A Personal Winter』は物語が時系列に沿って展開されていくわけではない。描かれた断片的なエピソードの中では、少年たちの抱える危うさや、親密さなどが描かれている。"
+    },
+    {
+      "source": "AUTOMATON",
+      "title": "『ペルソナ３ リロード』が70％オフで約2300円。『サイレントヒル2』リメイク版は72％オフの約2400円といずれも最安値級。今週の高割引率PCゲーム",
+      "link": "https://automaton-media.com/articles/newsjp/20261227-487343/",
+      "pubDate": "Sun, 27 Dec 2026 04:42:34 +0000",
+      "summary": "本稿ではSteamにてここ1週間でセールが開始されたタイトルを紹介しているが、今週は「Steamウィンターセール」の開幕翌週。そのため観測範囲を先週にまで広げている。"
+    },
+    {
+      "source": "AUTOMATON",
+      "title": "東方二次創作“肉弾幕ごっこ”対戦アクション『東方肉弾幕』無料版が公開。小高和剛氏率いるトゥーキョーゲームスが、“クトゥルフ系の新作ゲーム”を手がける模様。今週の見逃せないゲーム記事7選",
+      "link": "https://automaton-media.com/articles/newsjp/20261227-487331/",
+      "pubDate": "Sun, 27 Dec 2026 02:41:51 +0000",
+      "summary": "今週のAUTOMATONにて反響の大きかったゲーム紹介系記事を中心に、7本の記事をピックアップ。今週は『東方肉弾幕』のほか、『Untangle The Internet』などが話題となった。"
+    },
+    {
+      "source": "4Gamer",
+      "title": "騎空士たちが集う年末の祭典「グラブルフェス2026」。新アトラクションや精巧な展示をオフィシャルフォトで紹介",
+      "link": "https://www.4gamer.net/games/401/G040155/20261227001/",
+      "pubDate": "2026-12-27T01:16:29.000Z",
+      "summary": "Cygamesは，2026年12月26日，27日に東京ビッグサイトで「グラブルフェス2026」を開催している。10回目を迎えた今年は，十二神将の縁日や盆踊り，ルーム型の謎解きゲームなど，新たなコンテンツも登場。開催初日の会場の模様を，オフィシャルフォトとともに紹介しよう。"
     },
     {
       "source": "AUTOMATON",
@@ -35210,83 +35397,6 @@
       "summary": "Cygamesは本日，アニメRPG「プリンセスコネクト！Re:Dive」の公式番組「プリコネチャンネルRe:Dive第420回〜年末SP放送〜」にて，2027年2月13日にオンライン開催予定の「プリコネフェス2027Starring!」の最新情報を公開した。"
     },
     {
-      "source": "GameSpark",
-      "title": "【読者プレゼント】『ゼンレスゾーンゼロ』ボンプのぬいぐるみなどが入った福袋を抽選で10名様に！【Game*Spark20周年プレゼントキャンペーン🎉🎁】",
-      "link": "http://www.gamespark.jp/article/2026/12/26/176572.html",
-      "pubDate": "2026-12-26T11:00:03.000Z",
-      "summary": ""
-    },
-    {
-      "source": "AUTOMATON",
-      "title": "『Escape from Tarkov』シーズン2まもなく開幕、舞台は青ヘル「国連軍」が支配する“if世界”。新マップに新ボス、「歩きながら弾込め」など新要素も",
-      "link": "https://automaton-media.com/articles/newsjp/20261226-487309/",
-      "pubDate": "Sat, 26 Dec 2026 10:53:42 +0000",
-      "summary": "Battlestate Gamesは12月26日、『Escape from Tarkov』のシーズン2「UNTAR Control」を開始した。"
-    },
-    {
-      "source": "GameSpark",
-      "title": "『進撃の巨人3』カメラ・照準・集中モードのオプション拡張などを含むアップデート予告―不満の声が集まるロード時間への言及は確認できず",
-      "link": "http://www.gamespark.jp/article/2026/12/26/176571.html",
-      "pubDate": "2026-12-26T10:15:03.000Z",
-      "summary": ""
-    },
-    {
-      "source": "GameSpark",
-      "title": "スイッチ2の大作を最大85％オフで遊ぼう！『FF7』リメイク2作が激安の「986円」、『Tales of ARISE』『RDR』などは最安値を更新【eショップのお薦めセール】",
-      "link": "http://www.gamespark.jp/article/2026/12/26/176570.html",
-      "pubDate": "2026-12-26T10:00:03.000Z",
-      "summary": ""
-    },
-    {
-      "source": "GameSpark",
-      "title": "“レンガに水をやるゲーム”『レンガリウム』Steamで正式リリース―好評率100%、勝ち負けもスコアもない",
-      "link": "http://www.gamespark.jp/article/2026/12/26/176569.html",
-      "pubDate": "2026-12-26T09:45:02.000Z",
-      "summary": ""
-    },
-    {
-      "source": "AUTOMATON",
-      "title": "​おまけだけど、やっぱり嬉しい、喜び方もいろいろ。AUTOMATONライター陣が選ぶ「2026年で一番嬉しかった実績（トロフィー）」 大賞",
-      "link": "https://automaton-media.com/articles/columnjp/automaton-awards-2026-trophy-20261226-487255/",
-      "pubDate": "Sat, 26 Dec 2026 09:34:30 +0000",
-      "summary": "本稿では、年末企画第1弾としてAUTOMATONライター陣が「今年一番嬉しかった実績」をピックアップ。"
-    },
-    {
-      "source": "GameSpark",
-      "title": "“自由すぎる”恋愛も楽じゃない？新生『Fable』ではロマンス相手を好きなだけ掛け持ちできるが、離婚すると所持金は半分に。不倫をネタに脅迫されることも",
-      "link": "http://www.gamespark.jp/article/2026/12/26/176568.html",
-      "pubDate": "2026-12-26T09:15:02.000Z",
-      "summary": ""
-    },
-    {
-      "source": "GameSpark",
-      "title": "美少女サバイバルCo-opシューター『CODEXIUM』生成AI音楽を取り止めると宣言。コミュニティからの不安や失望のコメントを受け、アーティストと協力して制作へ",
-      "link": "http://www.gamespark.jp/article/2026/12/26/176567.html",
-      "pubDate": "2026-12-26T08:45:03.000Z",
-      "summary": ""
-    },
-    {
-      "source": "GameSpark",
-      "title": "『Escape from Tarkov』シーズン2「UNTAR Control」開幕！国連軍が戦線を維持したIF世界。深刻な物資不足や特殊ルールなど過酷な環境が待ち受ける",
-      "link": "http://www.gamespark.jp/article/2026/12/26/176566.html",
-      "pubDate": "2026-12-26T08:26:30.000Z",
-      "summary": ""
-    },
-    {
-      "source": "AUTOMATON",
-      "title": "人気YouTuber・たっくー氏が作るホラーゲーム『八月三十二日』インタビュー。自身の祖母の家を忠実に再現、数千の怪談を語ってきた男が考える「怖いゲーム」とは",
-      "link": "https://automaton-media.com/articles/interviewsjp/20261226-487292/",
-      "pubDate": "Sat, 26 Dec 2026 08:11:31 +0000",
-      "summary": "本稿では和風ホラーゲーム『八月三十二日』を手がけたたっくー氏にインタビューを実施。同氏はYouTubeチャンネル「たっくーTVれいでぃお」を運営している。YouTuberという立場の同氏がなぜゲーム制作に踏み込んだか、その詳細を訊いた。"
-    },
-    {
-      "source": "AUTOMATON",
-      "title": "Steamで開発者の本人確認が「爆速化した」との報告相次ぐ、まずは段階的運用からか。「3か月待ちが5分で終わる」新システム、“審査遅れ”の解消に期待",
-      "link": "https://automaton-media.com/articles/newsjp/20261226-487288/",
-      "pubDate": "Sat, 26 Dec 2026 07:54:35 +0000",
-      "summary": "Steamで、開発者の本人確認プロセスが刷新されたとの報告が上がり始めている。部分的な導入と見られるが、審査が速やかに終わるとしてすでに話題となっているようだ。"
-    },
-    {
       "source": "4Gamer",
       "title": "「Escape from Tarkov」のSeason2“UNTAR Control”が開幕。4Gamerプロモコード配布中",
       "link": "https://www.4gamer.net/games/375/G037564/20261225017/",
@@ -35301,20 +35411,6 @@
       "summary": ""
     },
     {
-      "source": "AUTOMATON",
-      "title": "因習村生活シム『ほの暮しの庭』、岐阜県各務原市の「ふるさと納税」の返礼品になる。実は日本一ソフトウェアと縁深い各務原市、寄附すればほのぼのホラー人気作がもらえる",
-      "link": "https://automaton-media.com/articles/newsjp/20261226-487281/",
-      "pubDate": "Sat, 26 Dec 2026 05:28:16 +0000",
-      "summary": "日本一ソフトウェアは12月26日、岐阜県各務原市のふるさと納税返礼品に『ほの暮しの庭』が追加されたと発表した。約3万円の寄附をすることで、Nintendo Switch/Nintendo Switch 2/PS5版から選択し、ゲームソフトを受け取ることが可能となっている。"
-    },
-    {
-      "source": "AUTOMATON",
-      "title": "開発終了のステルスアクション『Thick As Thieves』、ソースコードをGitHubで公開。“オープンソース化”で作品の未来をコミュニティに託す",
-      "link": "https://automaton-media.com/articles/newsjp/20261226-487271/",
-      "pubDate": "Sat, 26 Dec 2026 03:04:02 +0000",
-      "summary": "MegabitとOtherSide Entertainmentは12月23日、『Thick As Thieves』をオープンソース化すると発表した。本作は開発元の人員削減でサポート終了がアナウンスされていたが、ゲームの未来をコミュニティに託すために、オープンソース化したという。"
-    },
-    {
       "source": "4Gamer",
       "title": "都市伝説を拳で鎮圧せよ。「世界虚構管理連盟: WPCA」クローズドαテストで見えたハンティングアクションの気持ちよさ【プレイレポ】",
       "link": "https://www.4gamer.net/games/039/G103932/20261225032/",
@@ -35327,66 +35423,17 @@
       "link": "https://www.4gamer.net/games/448/G044868/20261221040/",
       "pubDate": "2026-12-26T02:15:00.000Z",
       "summary": "毎月第4土曜日に掲載している連載「俺のコラボカフェ」は，現役シェフである大西哲也氏が，さまざまなゲームなどと勝手にコラボし，イメージしたレシピを紹介するというコーナーだ。今回のお題は，シリーズ13年ぶりの新作「GTA6」。作中の大都市バイスシティの街角を思い浮かべながら，ローストポークから手作りするマイアミ風のキューバサンドを教わった。"
-    },
-    {
-      "source": "4Gamer",
-      "title": "「勝利の女神：NIKKE」，新年SP放送を12月27日19：00から配信。冬の装いのラプンツェルと紅蓮を描いたビジュアルも公開",
-      "link": "https://www.4gamer.net/games/456/G045622/20261225046/",
-      "pubDate": "2026-12-26T02:00:00.000Z",
-      "summary": "LevelInfiniteは本日，「勝利の女神：NIKKE」の新年SP放送「アークからの新春だより」を2026年12月27日19：00から配信すると発表した。公式Xアカウントでは，白いベレー帽をかぶった「ラプンツェル」と，赤と白の和装をまとった「紅蓮」のビジュアルも公開された。"
-    },
-    {
-      "source": "AUTOMATON",
-      "title": "タイムループ殺し屋FPS『DEATHLOOP』24時間限定で無料配布中、Epic Gamesストアにて。定価8778円の大作がタダ",
-      "link": "https://automaton-media.com/articles/newsjp/20261225-487244/",
-      "pubDate": "Fri, 25 Dec 2026 16:00:07 +0000",
-      "summary": "Epic Gamesストアにて12月26日、『DEATHLOOP』の無料配布が開始された。配布期間は12月27日午前1時まで。"
-    },
-    {
-      "source": "4Gamer",
-      "title": "「ペルソナ4 リバイバル」，雪の日に流れる楽曲「SNOWFLAKES -Revival-」の先行配信を開始。リリックビデオも公開",
-      "link": "https://www.4gamer.net/games/918/G091829/20261225073/",
-      "pubDate": "2026-12-25T14:26:44.000Z",
-      "summary": "アトラスは本日（2026年12月25日），RPG「ペルソナ4リバイバル」に収録される楽曲「SNOWFLAKES-Revival-」の先行配信を開始した。「ペルソナ4」で雪の日に流れる楽曲を新たにアレンジしたもので，ボーカルは佐々木詩織さんが担当している。リリックビデオも公開された。"
-    },
-    {
-      "source": "AUTOMATON",
-      "title": "PS5『地球防衛軍6.2』最新生放送まとめ。新生物「危険植物」の“ぞわぞわムーブ”初披露、既存ミッションも敵倍増リニューアル",
-      "link": "https://automaton-media.com/articles/newsjp/20261225-487229/",
-      "pubDate": "Fri, 25 Dec 2026 13:48:54 +0000",
-      "summary": "『地球防衛軍6.2 INVADERS FROM ANOTHER WORLD』の既存ミッションの変化、新たな敵「危険植物」に関する新情報を発表した。"
-    },
-    {
-      "source": "4Gamer",
-      "title": "日本のインディーゲームをSteam特設ページで紹介。「JAPAN INDIE GAME 祭」に出展する発売済みの国産インディーゲームの募集がスタート",
-      "link": "https://www.4gamer.net/games/991/G999101/20261225071/",
-      "pubDate": "2026-12-25T13:00:19.000Z",
-      "summary": "映像産業振興機構は本日（2026年12月25日），2027年3月にSteamで開催予定の「JAPANINDIEGAME祭」の出展受付を開始した。対象はSteamで発売済みの国産インディーゲームで，約50作品を募集する。出展は無料で，応募の締切は2027年1月25日23：59だ。"
-    },
-    {
-      "source": "4Gamer",
-      "title": "フロム・ソフトウェア，お年玉くじ付きニューイヤーカードの登録受付を開始。絵柄は「The Duskbloods」「ARMORED CORE PRISONER'S VIGIL」の2種類",
-      "link": "https://www.4gamer.net/games/897/G089770/20261225070/",
-      "pubDate": "2026-12-25T12:26:30.000Z",
-      "summary": "フロム・ソフトウェアは本日（2026年12月25日），「ニューイヤーカードプレゼントキャンペーン2027」を開始した。登録すると，非売品のパーカーなどが当たるお年玉くじ付きのニューイヤーカードがメールで届く。絵柄は「TheDuskbloods」「ARMOREDCOREPRISONER'SVIGIL」の2種類だ。"
-    },
-    {
-      "source": "AUTOMATON",
-      "title": "文化庁など主催、Steamの国産インディーゲームイベント「JAPAN INDIE GAME 祭」来年3月に開催へ。参加費無料",
-      "link": "https://automaton-media.com/articles/newsjp/20261225-487183/",
-      "pubDate": "Fri, 25 Dec 2026 09:52:16 +0000",
-      "summary": "日本のインディーゲーム作品を国内外のユーザーへ広く発信するSteam共同展示イベント「JAPAN INDIE GAME 祭」が実施される。"
     }
   ],
   "twitter": {
     "source": "Twitter/X (mock)",
-    "fetched_at": "2026-12-27T01:06:06.421Z",
+    "fetched_at": "2026-12-28T01:49:43.700Z",
     "tweets": [
       {
         "id": "mock-0-0",
         "author": "user_00",
         "text": "メメントモリ についての感想ツイート (mock 1)",
-        "pubDate": "2026-12-27T01:06:06.421Z",
+        "pubDate": "2026-12-28T01:49:43.700Z",
         "link": null,
         "keyword": "メメントモリ"
       },
@@ -35394,7 +35441,7 @@
         "id": "mock-0-1",
         "author": "user_01",
         "text": "メメントモリ についての感想ツイート (mock 2)",
-        "pubDate": "2026-12-26T19:06:06.421Z",
+        "pubDate": "2026-12-27T19:49:43.700Z",
         "link": null,
         "keyword": "メメントモリ"
       },
@@ -35402,7 +35449,7 @@
         "id": "mock-0-2",
         "author": "user_02",
         "text": "メメントモリ についての感想ツイート (mock 3)",
-        "pubDate": "2026-12-26T13:06:06.421Z",
+        "pubDate": "2026-12-27T13:49:43.700Z",
         "link": null,
         "keyword": "メメントモリ"
       },
@@ -35410,7 +35457,7 @@
         "id": "mock-0-3",
         "author": "user_03",
         "text": "メメントモリ についての感想ツイート (mock 4)",
-        "pubDate": "2026-12-26T07:06:06.421Z",
+        "pubDate": "2026-12-27T07:49:43.700Z",
         "link": null,
         "keyword": "メメントモリ"
       },
@@ -35418,7 +35465,7 @@
         "id": "mock-1-0",
         "author": "user_10",
         "text": "#メメントモリ についての感想ツイート (mock 1)",
-        "pubDate": "2026-12-27T00:06:06.421Z",
+        "pubDate": "2026-12-28T00:49:43.700Z",
         "link": null,
         "keyword": "#メメントモリ"
       },
@@ -35426,7 +35473,7 @@
         "id": "mock-1-1",
         "author": "user_11",
         "text": "#メメントモリ についての感想ツイート (mock 2)",
-        "pubDate": "2026-12-26T18:06:06.421Z",
+        "pubDate": "2026-12-27T18:49:43.700Z",
         "link": null,
         "keyword": "#メメントモリ"
       },
@@ -35434,7 +35481,7 @@
         "id": "mock-1-2",
         "author": "user_12",
         "text": "#メメントモリ についての感想ツイート (mock 3)",
-        "pubDate": "2026-12-26T12:06:06.421Z",
+        "pubDate": "2026-12-27T12:49:43.700Z",
         "link": null,
         "keyword": "#メメントモリ"
       },
@@ -35442,7 +35489,7 @@
         "id": "mock-1-3",
         "author": "user_13",
         "text": "#メメントモリ についての感想ツイート (mock 4)",
-        "pubDate": "2026-12-26T06:06:06.421Z",
+        "pubDate": "2026-12-27T06:49:43.700Z",
         "link": null,
         "keyword": "#メメントモリ"
       },
@@ -35450,7 +35497,7 @@
         "id": "mock-2-0",
         "author": "user_20",
         "text": "MementoMori についての感想ツイート (mock 1)",
-        "pubDate": "2026-12-26T23:06:06.421Z",
+        "pubDate": "2026-12-27T23:49:43.700Z",
         "link": null,
         "keyword": "MementoMori"
       },
@@ -35458,7 +35505,7 @@
         "id": "mock-2-1",
         "author": "user_21",
         "text": "MementoMori についての感想ツイート (mock 2)",
-        "pubDate": "2026-12-26T17:06:06.421Z",
+        "pubDate": "2026-12-27T17:49:43.700Z",
         "link": null,
         "keyword": "MementoMori"
       },
@@ -35466,7 +35513,7 @@
         "id": "mock-2-2",
         "author": "user_22",
         "text": "MementoMori についての感想ツイート (mock 3)",
-        "pubDate": "2026-12-26T11:06:06.421Z",
+        "pubDate": "2026-12-27T11:49:43.700Z",
         "link": null,
         "keyword": "MementoMori"
       },
@@ -35474,7 +35521,7 @@
         "id": "mock-2-3",
         "author": "user_23",
         "text": "MementoMori についての感想ツイート (mock 4)",
-        "pubDate": "2026-12-26T05:06:06.421Z",
+        "pubDate": "2026-12-27T05:49:43.700Z",
         "link": null,
         "keyword": "MementoMori"
       }
@@ -35486,25 +35533,16 @@
       "avgTextLength": 29,
       "daily": [
         {
-          "date": "2026-12-26",
+          "date": "2026-12-27",
           "count": 10
         },
         {
-          "date": "2026-12-27",
+          "date": "2026-12-28",
           "count": 2
         }
       ]
     },
     "history": [
-      {
-        "date": "2026-10-11",
-        "stats": {
-          "totalTweets": 12,
-          "uniqueAuthors": 12,
-          "tweetsPerDay": 6,
-          "avgTextLength": 29
-        }
-      },
       {
         "date": "2026-10-12",
         "stats": {
@@ -35759,6 +35797,15 @@
       },
       {
         "date": "2026-12-27",
+        "stats": {
+          "totalTweets": 12,
+          "uniqueAuthors": 12,
+          "tweetsPerDay": 6,
+          "avgTextLength": 29
+        }
+      },
+      {
+        "date": "2026-12-28",
         "stats": {
           "totalTweets": 12,
           "uniqueAuthors": 12,

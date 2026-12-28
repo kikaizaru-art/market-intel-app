@@ -146,15 +146,15 @@
         "recentChanges": "【v5.2.0】<br>====================================<br>・不具合の修正<br>===================================="
       },
       "2026-12": {
-        "score": 4.4865446,
-        "ratings": 94702,
+        "score": 4.489527,
+        "ratings": 94712,
         "reviews": 9669,
         "histogram": {
-          "1": 5249,
-          "2": 2138,
-          "3": 3948,
-          "4": 13302,
-          "5": 70057
+          "1": 5212,
+          "2": 2110,
+          "3": 3940,
+          "4": 13275,
+          "5": 70169
         },
         "reviewVelocity": {
           "perDay": 2.1,
@@ -311,14 +311,14 @@
       },
       "2026-12": {
         "score": 3.9794464,
-        "ratings": 100008,
+        "ratings": 100007,
         "reviews": 29136,
         "histogram": {
           "1": 13828,
           "2": 4212,
           "3": 7325,
           "4": 19455,
-          "5": 55183
+          "5": 55182
         },
         "reviewVelocity": {
           "perDay": 0.5,
@@ -474,19 +474,19 @@
         "recentChanges": "【アップデート内容】<br>1．セレスチアル英雄の追加：アップデート完了後、「怒涛烈風」ジョリーンが星占いとギルドショップで獲得できるようになります。<br>2．グレイヴボーン英雄の追加：アップデート完了後、「オーメンナイト」バートンが登場します。<br>3．ブライト英雄の追加：11月13日00:00（UTC）より、「隻腕の剣聖」セインが登場します。<br>4．サブミッション【永遠の思い出】を追加。メインシナリオ「生死の歌」クリア後に開放されます。"
       },
       "2026-12": {
-        "score": 4.2488823,
-        "ratings": 302631,
+        "score": 4.246657,
+        "ratings": 302655,
         "reviews": 1445,
         "histogram": {
-          "1": 27031,
-          "2": 12159,
-          "3": 15323,
-          "4": 51847,
-          "5": 196179
+          "1": 26979,
+          "2": 12563,
+          "3": 15275,
+          "4": 51700,
+          "5": 196045
         },
         "reviewVelocity": {
           "perDay": 0.1,
-          "span": 211
+          "span": 216
         },
         "version": "1.8.31",
         "recentChanges": "【アップデート内容】<br>1．カタストロフ英雄の追加：「堕落の処刑人」ウェニエルを追加します。<br>2．ボイドビジターの追加：「論理の名探偵」ホームズを追加します。<br>3．グレイヴボーン英雄の追加：「怠惰の吸血鬼」テペシュを追加します。<br>4．サブミッション【鴉の囁き】を追加。メインシナリオ「生死の歌」クリア後に開放されます。"
@@ -802,18 +802,18 @@
         "recentChanges": "『勝利の女神：NIKKE』4周年記念イベント「MARIA-n」リリース！<br><br>【新ニケ】<br>SSR マリアン：クイーン<br>SSR 紅蓮：神殺<br>SSR ラプンツェル：サンクチュアリ<br><br>【新イベント】<br>4周年フルボイスストーリーイベント「MARIA-n」<br>ミニゲーム「FADING AFFECTION」<br>VOLT TRIP<br><br>【新コスチューム】<br>スノーホワイト : ヘビーアームズ - ラクリモーサ<br>マリアン：クイーン - ラスト・アフェクション<br>ナユタ - 三毒<br>ネオン：ビジョン・アイ - ディアグレイス<br><br>【その他】<br>メインチャプター49、50公開<br>「スキルリセット」機能が期間限定で解放<br>チャンピオンアリーナ正式オープン<br>ジオラマロビー追加<br><br>【改善事項】<br>※改善事項および不具合の修正内容については、ゲーム内のお知らせをご覧ください。"
       },
       "2026-12": {
-        "score": 4.572407,
-        "ratings": 631230,
-        "reviews": 14001,
+        "score": 4.5728726,
+        "ratings": 631323,
+        "reviews": 14002,
         "histogram": {
-          "1": 26638,
-          "2": 6151,
-          "3": 23588,
-          "4": 97710,
-          "5": 477131
+          "1": 26598,
+          "2": 6126,
+          "3": 23589,
+          "4": 97679,
+          "5": 477319
         },
         "reviewVelocity": {
-          "perDay": 2.7,
+          "perDay": 2.8,
           "span": 11
         },
         "version": "154.8.6",
@@ -966,19 +966,19 @@
         "recentChanges": "・表示ミス及び軽微な不具合の修正"
       },
       "2026-12": {
-        "score": 3.0493412,
-        "ratings": 40224,
-        "reviews": 12500,
+        "score": 3.0482955,
+        "ratings": 40228,
+        "reviews": 12501,
         "histogram": {
-          "1": 16791,
+          "1": 16799,
           "2": 1890,
-          "3": 1828,
-          "4": 1963,
-          "5": 17747
+          "3": 1838,
+          "4": 1962,
+          "5": 17733
         },
         "reviewVelocity": {
-          "perDay": 5,
-          "span": 6
+          "perDay": 4.4,
+          "span": 7
         },
         "version": "1.76.488433",
         "recentChanges": "・表示ミス及び軽微な不具合の修正"
@@ -987,81 +987,6 @@
   },
   "trends": [],
   "ranking": [
-    {
-      "date": "2026-05-31",
-      "positions": [
-        {
-          "id": "memento-mori",
-          "name": "メメントモリ",
-          "collection": "top_grossing",
-          "rank": 6,
-          "totalInList": 200
-        },
-        {
-          "id": "houchi-shoujo",
-          "name": "放置少女",
-          "collection": "top_grossing",
-          "rank": 8,
-          "totalInList": 200
-        },
-        {
-          "id": "afk-journey",
-          "name": "AFK Journey",
-          "collection": "top_grossing",
-          "rank": 88,
-          "totalInList": 200
-        },
-        {
-          "id": "nikke",
-          "name": "勝利の女神:NIKKE",
-          "collection": "top_grossing",
-          "rank": 3,
-          "totalInList": 200
-        },
-        {
-          "id": "bluearchive",
-          "name": "ブルーアーカイブ",
-          "collection": "top_grossing",
-          "rank": 4,
-          "totalInList": 200
-        },
-        {
-          "id": "memento-mori",
-          "name": "メメントモリ",
-          "collection": "top_free",
-          "rank": 17,
-          "totalInList": 200
-        },
-        {
-          "id": "houchi-shoujo",
-          "name": "放置少女",
-          "collection": "top_free",
-          "rank": 77,
-          "totalInList": 200
-        },
-        {
-          "id": "afk-journey",
-          "name": "AFK Journey",
-          "collection": "top_free",
-          "rank": 173,
-          "totalInList": 200
-        },
-        {
-          "id": "nikke",
-          "name": "勝利の女神:NIKKE",
-          "collection": "top_free",
-          "rank": 49,
-          "totalInList": 200
-        },
-        {
-          "id": "bluearchive",
-          "name": "ブルーアーカイブ",
-          "collection": "top_free",
-          "rank": 29,
-          "totalInList": 200
-        }
-      ]
-    },
     {
       "date": "2026-06-01",
       "positions": [
@@ -7197,22 +7122,77 @@
           "totalInList": 200
         }
       ]
+    },
+    {
+      "date": "2026-12-28",
+      "positions": [
+        {
+          "id": "memento-mori",
+          "name": "メメントモリ",
+          "collection": "top_grossing",
+          "rank": 12,
+          "totalInList": 200
+        },
+        {
+          "id": "houchi-shoujo",
+          "name": "放置少女",
+          "collection": "top_grossing",
+          "rank": 10,
+          "totalInList": 200
+        },
+        {
+          "id": "afk-journey",
+          "name": "AFK Journey",
+          "collection": "top_grossing",
+          "rank": 138,
+          "totalInList": 200
+        },
+        {
+          "id": "nikke",
+          "name": "勝利の女神:NIKKE",
+          "collection": "top_grossing",
+          "rank": 6,
+          "totalInList": 200
+        },
+        {
+          "id": "bluearchive",
+          "name": "ブルーアーカイブ",
+          "collection": "top_grossing",
+          "rank": 5,
+          "totalInList": 200
+        },
+        {
+          "id": "memento-mori",
+          "name": "メメントモリ",
+          "collection": "top_free",
+          "rank": 25,
+          "totalInList": 200
+        },
+        {
+          "id": "houchi-shoujo",
+          "name": "放置少女",
+          "collection": "top_free",
+          "rank": 63,
+          "totalInList": 200
+        },
+        {
+          "id": "nikke",
+          "name": "勝利の女神:NIKKE",
+          "collection": "top_free",
+          "rank": 64,
+          "totalInList": 200
+        },
+        {
+          "id": "bluearchive",
+          "name": "ブルーアーカイブ",
+          "collection": "top_free",
+          "rank": 39,
+          "totalInList": 200
+        }
+      ]
     }
   ],
   "community": [
-    {
-      "date": "2026-10-11",
-      "stats": {
-        "totalPosts": 2,
-        "postsPerDay": 1.2,
-        "avgScore": 75,
-        "avgComments": 25,
-        "maxScore": 120,
-        "bySubreddit": {
-          "gachagaming": 2
-        }
-      }
-    },
     {
       "date": "2026-10-12",
       "stats": {
@@ -7589,10 +7569,68 @@
           "gachagaming": 2
         }
       }
+    },
+    {
+      "date": "2026-12-28",
+      "stats": {
+        "totalPosts": 2,
+        "postsPerDay": 1.2,
+        "avgScore": 75,
+        "avgComments": 25,
+        "maxScore": 120,
+        "bySubreddit": {
+          "gachagaming": 2
+        }
+      }
     }
   ],
   "reviewTexts": {
     "memento-mori": [
+      {
+        "id": "9c4ede95-15c4-4a7d-ac19-ced756451622",
+        "score": 5,
+        "text": "のんびり進められて音楽も良い",
+        "date": "2026-12-26T23:51:12.927Z",
+        "thumbsUp": 0,
+        "appVersion": "5.5.0",
+        "capturedAt": "2026-12-28T01:49:43.712Z"
+      },
+      {
+        "id": "c7381e59-0326-4d64-8c86-dfe945887511",
+        "score": 5,
+        "text": "正直不満なんていくらでもあるけどそれ以上に魅力に溢れてるよなぁ",
+        "date": "2026-12-26T23:17:01.931Z",
+        "thumbsUp": 0,
+        "appVersion": "5.5.0",
+        "capturedAt": "2026-12-28T01:49:43.712Z"
+      },
+      {
+        "id": "354d91d6-41a1-4d37-a440-60c74b42824f",
+        "score": 5,
+        "text": "放置で強くなれる",
+        "date": "2026-12-26T21:16:59.222Z",
+        "thumbsUp": 0,
+        "appVersion": "5.5.0",
+        "capturedAt": "2026-12-28T01:49:43.712Z"
+      },
+      {
+        "id": "eeae4e1f-599e-4d12-b598-4201a3728dd8",
+        "score": 5,
+        "text": "放置ゲームでも同ギルドの人達と話せるのが楽しいしイベントも豊富でありがたいです‼️ですがアプデの時私の容量が少ないのか分かりませんが一気に1ギガほど食うのでちょっとなー、と思いました！それと少し容量食いすぎかなー、と思います🤔",
+        "date": "2026-12-26T01:29:45.230Z",
+        "thumbsUp": 0,
+        "appVersion": "5.5.0",
+        "capturedAt": "2026-12-28T01:49:43.712Z"
+      },
+      {
+        "id": "5d5d3940-9e80-48b8-b4d7-66cf3e320d54",
+        "score": 5,
+        "text": "久しぶりのRPGでしたが、繊細な音楽やキャラクターの声に耳を傾けつつ、楽しくストーリーを進めています☆",
+        "date": "2026-12-26T01:08:30.739Z",
+        "thumbsUp": 0,
+        "appVersion": "5.5.0",
+        "capturedAt": "2026-12-28T01:49:43.712Z"
+      },
       {
         "id": "6b8ebf03-6604-40a3-869f-c5c4cb448044",
         "score": 5,
@@ -16948,6 +16986,15 @@
       }
     ],
     "afk-journey": [
+      {
+        "id": "e1ec05a7-7fd5-49be-b805-85a95a5c1938",
+        "score": 2,
+        "text": "残念ながらストーリーを読み進める事以外は特に面白いものは無い",
+        "date": "2026-12-26T03:54:28.580Z",
+        "thumbsUp": 0,
+        "appVersion": "1.8.31",
+        "capturedAt": "2026-12-28T01:49:43.712Z"
+      },
       {
         "id": "4f0aa8b0-cad6-4e79-a43e-913e0b4d2067",
         "score": 5,
@@ -33015,15 +33062,6 @@
   "youtubeChannels": {},
   "twitter": [
     {
-      "date": "2026-10-11",
-      "stats": {
-        "totalTweets": 12,
-        "uniqueAuthors": 12,
-        "tweetsPerDay": 6,
-        "avgTextLength": 29
-      }
-    },
-    {
       "date": "2026-10-12",
       "stats": {
         "totalTweets": 12,
@@ -33277,6 +33315,15 @@
     },
     {
       "date": "2026-12-27",
+      "stats": {
+        "totalTweets": 12,
+        "uniqueAuthors": 12,
+        "tweetsPerDay": 6,
+        "avgTextLength": 29
+      }
+    },
+    {
+      "date": "2026-12-28",
       "stats": {
         "totalTweets": 12,
         "uniqueAuthors": 12,

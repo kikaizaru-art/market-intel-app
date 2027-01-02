@@ -164,19 +164,19 @@
         "recentChanges": "【v5.5.0】<br>====================================<br>・不具合の修正<br>===================================="
       },
       "2027-01": {
-        "score": 4.4881973,
-        "ratings": 94739,
-        "reviews": 9676,
+        "score": 4.488047,
+        "ratings": 94748,
+        "reviews": 9678,
         "histogram": {
-          "1": 5234,
-          "2": 2158,
-          "3": 3911,
-          "4": 13238,
-          "5": 70187
+          "1": 5241,
+          "2": 2160,
+          "3": 3919,
+          "4": 13207,
+          "5": 70214
         },
         "reviewVelocity": {
-          "perDay": 2.3,
-          "span": 13
+          "perDay": 2.2,
+          "span": 14
         },
         "version": "5.5.0",
         "recentChanges": "【v5.5.0】<br>====================================<br>・不具合の修正<br>===================================="
@@ -346,19 +346,19 @@
         "recentChanges": "パフォーマンス最適化"
       },
       "2027-01": {
-        "score": 3.978639,
-        "ratings": 100010,
+        "score": 3.9785352,
+        "ratings": 100008,
         "reviews": 29139,
         "histogram": {
-          "1": 13834,
+          "1": 13835,
           "2": 4221,
-          "3": 7344,
-          "4": 19450,
-          "5": 55156
+          "3": 7345,
+          "4": 19451,
+          "5": 55151
         },
         "reviewVelocity": {
-          "perDay": 0.6,
-          "span": 54
+          "perDay": 0.5,
+          "span": 57
         },
         "version": "2.3.168",
         "recentChanges": "パフォーマンス最適化"
@@ -529,14 +529,14 @@
       },
       "2027-01": {
         "score": 4.2477612,
-        "ratings": 302764,
+        "ratings": 302777,
         "reviews": 1444,
         "histogram": {
-          "1": 27113,
-          "2": 12200,
+          "1": 27114,
+          "2": 12201,
           "3": 15364,
-          "4": 51966,
-          "5": 196118
+          "4": 51969,
+          "5": 196127
         },
         "reviewVelocity": {
           "perDay": 0.1,
@@ -892,19 +892,19 @@
         "recentChanges": "『勝利の女神：NIKKE』A.C.P.U. HO HO HOLD IT! Ver.リリース！<br><br>【新ニケ】<br>SSR ブレッディ：サンタシュトーレン<br>SSR キリ：ブラインドルドルフ<br><br>【新イベント】<br>新フルボイスストーリーイベント「A.C.P.U. HO HO HOLD IT!」<br>ミニゲーム「MECHA PATROL DRIFT」<br>21日間ログインイベント<br><br>【新コスチューム】<br>ロザンナ - ヴェイルド・ピオニー<br>ポリ - ヒドゥン・バッジ<br>アンカー：イノセントメイド - スクイシーマフラー<br><br>【その他】<br>アリーナのリプレイおよび戦闘ログを改善<br>迎撃戦のクイック戦闘回数の選択機能を追加<br>新プロフィールカードオブジェクト<br>新称号<br><br>【改善事項】<br>※改善事項および不具合の修正内容については、ゲーム内のお知らせをご確認ください。"
       },
       "2027-01": {
-        "score": 4.5729737,
-        "ratings": 631696,
-        "reviews": 14006,
+        "score": 4.5716586,
+        "ratings": 631996,
+        "reviews": 14011,
         "histogram": {
-          "1": 26513,
-          "2": 6116,
-          "3": 23657,
-          "4": 98007,
-          "5": 477390
+          "1": 26864,
+          "2": 6053,
+          "3": 23656,
+          "4": 97747,
+          "5": 477658
         },
         "reviewVelocity": {
-          "perDay": 2.1,
-          "span": 14
+          "perDay": 2.5,
+          "span": 12
         },
         "version": "155.6.11",
         "recentChanges": "『勝利の女神：NIKKE』FAIRY TALE&#39;S END Ver.リリース！<br><br>【新ニケ】<br>SSR ドロシー：ゴッデス<br><br>【新イベント】<br>新フルボイスストーリーイベント「FAIRY TALE&#39;S END」<br>14日間ログインイベント<br><br>【新コスチューム】<br>ドロシー：ゴッデス - 勝利の女神<br>シラツル - ホワイトモーメント<br>ドレイク：グレイトヴィラン - デーモンロード<br><br>【その他】<br>誕生日イベント追加<br>新コンテンツ - レイドラッシュ追加<br>新プロフィールカードオブジェクト<br>新称号<br><br>【改善事項】<br>※改善事項および不具合の修正内容については、ゲーム内のお知らせをご確認ください。"
@@ -1074,19 +1074,19 @@
         "recentChanges": "・表示ミス及び軽微な不具合の修正"
       },
       "2027-01": {
-        "score": 3.0526316,
-        "ratings": 40234,
-        "reviews": 12500,
+        "score": 3.052387,
+        "ratings": 40243,
+        "reviews": 12502,
         "histogram": {
-          "1": 16743,
+          "1": 16740,
           "2": 1909,
-          "3": 1837,
-          "4": 1971,
-          "5": 17770
+          "3": 1847,
+          "4": 1982,
+          "5": 17758
         },
         "reviewVelocity": {
-          "perDay": 3.8,
-          "span": 8
+          "perDay": 3.2,
+          "span": 9
         },
         "version": "1.76.490871",
         "recentChanges": "・表示ミス及び軽微な不具合の修正"
@@ -1095,74 +1095,6 @@
   },
   "trends": [],
   "ranking": [
-    {
-      "date": "2026-06-07",
-      "positions": [
-        {
-          "id": "memento-mori",
-          "name": "メメントモリ",
-          "collection": "top_grossing",
-          "rank": 10,
-          "totalInList": 200
-        },
-        {
-          "id": "houchi-shoujo",
-          "name": "放置少女",
-          "collection": "top_grossing",
-          "rank": 8,
-          "totalInList": 200
-        },
-        {
-          "id": "afk-journey",
-          "name": "AFK Journey",
-          "collection": "top_grossing",
-          "rank": 120,
-          "totalInList": 200
-        },
-        {
-          "id": "nikke",
-          "name": "勝利の女神:NIKKE",
-          "collection": "top_grossing",
-          "rank": 3,
-          "totalInList": 200
-        },
-        {
-          "id": "bluearchive",
-          "name": "ブルーアーカイブ",
-          "collection": "top_grossing",
-          "rank": 13,
-          "totalInList": 200
-        },
-        {
-          "id": "memento-mori",
-          "name": "メメントモリ",
-          "collection": "top_free",
-          "rank": 16,
-          "totalInList": 200
-        },
-        {
-          "id": "houchi-shoujo",
-          "name": "放置少女",
-          "collection": "top_free",
-          "rank": 58,
-          "totalInList": 200
-        },
-        {
-          "id": "nikke",
-          "name": "勝利の女神:NIKKE",
-          "collection": "top_free",
-          "rank": 46,
-          "totalInList": 200
-        },
-        {
-          "id": "bluearchive",
-          "name": "ブルーアーカイブ",
-          "collection": "top_free",
-          "rank": 49,
-          "totalInList": 200
-        }
-      ]
-    },
     {
       "date": "2026-06-10",
       "positions": [
@@ -7298,22 +7230,77 @@
           "totalInList": 200
         }
       ]
+    },
+    {
+      "date": "2027-01-02",
+      "positions": [
+        {
+          "id": "memento-mori",
+          "name": "メメントモリ",
+          "collection": "top_grossing",
+          "rank": 17,
+          "totalInList": 200
+        },
+        {
+          "id": "houchi-shoujo",
+          "name": "放置少女",
+          "collection": "top_grossing",
+          "rank": 8,
+          "totalInList": 200
+        },
+        {
+          "id": "afk-journey",
+          "name": "AFK Journey",
+          "collection": "top_grossing",
+          "rank": 182,
+          "totalInList": 200
+        },
+        {
+          "id": "nikke",
+          "name": "勝利の女神:NIKKE",
+          "collection": "top_grossing",
+          "rank": 2,
+          "totalInList": 200
+        },
+        {
+          "id": "bluearchive",
+          "name": "ブルーアーカイブ",
+          "collection": "top_grossing",
+          "rank": 15,
+          "totalInList": 200
+        },
+        {
+          "id": "memento-mori",
+          "name": "メメントモリ",
+          "collection": "top_free",
+          "rank": 32,
+          "totalInList": 200
+        },
+        {
+          "id": "houchi-shoujo",
+          "name": "放置少女",
+          "collection": "top_free",
+          "rank": 66,
+          "totalInList": 200
+        },
+        {
+          "id": "nikke",
+          "name": "勝利の女神:NIKKE",
+          "collection": "top_free",
+          "rank": 18,
+          "totalInList": 200
+        },
+        {
+          "id": "bluearchive",
+          "name": "ブルーアーカイブ",
+          "collection": "top_free",
+          "rank": 63,
+          "totalInList": 200
+        }
+      ]
     }
   ],
   "community": [
-    {
-      "date": "2026-11-03",
-      "stats": {
-        "totalPosts": 2,
-        "postsPerDay": 1.2,
-        "avgScore": 75,
-        "avgComments": 25,
-        "maxScore": 120,
-        "bySubreddit": {
-          "gachagaming": 2
-        }
-      }
-    },
     {
       "date": "2026-11-05",
       "stats": {
@@ -7690,10 +7677,41 @@
           "gachagaming": 2
         }
       }
+    },
+    {
+      "date": "2027-01-02",
+      "stats": {
+        "totalPosts": 2,
+        "postsPerDay": 1.2,
+        "avgScore": 75,
+        "avgComments": 25,
+        "maxScore": 120,
+        "bySubreddit": {
+          "gachagaming": 2
+        }
+      }
     }
   ],
   "reviewTexts": {
     "memento-mori": [
+      {
+        "id": "0f39b50e-29c3-4c03-baa2-49db7d661bfd",
+        "score": 2,
+        "text": "ポイ活の為に始めました。ゲーム部分★１。キャラ★２。BGM★３。物語★１。『ゲーマーにはお勧めしない』絵柄に関しては水彩画の様な柔らかく、ぼかした描き方であるけど、画力が低い所為か皆同じ顔立ちばかりでアイコンだけだと見分けが付かない。戦闘システムはAUTOで数値の殴り合いをただ見ているだけ。パーティー編成と装備品のみに頭を使えば特に問題の無いゲーム。戦略ゲーが大の苦手な人向け。無課金は最初は緩く楽しむ程度なら大丈夫だとは思います。が、このゲームシステムだと途中で育成が無課金だと進まなくなるタイプなので、微〜課金者向けが妥当な評価妥当思いました。",
+        "date": "2026-12-31T13:19:35.940Z",
+        "thumbsUp": 0,
+        "appVersion": "5.5.0",
+        "capturedAt": "2027-01-02T02:20:10.858Z"
+      },
+      {
+        "id": "f645ba7b-d149-43da-868d-70ba686753d8",
+        "score": 5,
+        "text": "気長にゲームする人だったらいいかも。",
+        "date": "2026-12-31T05:57:51.209Z",
+        "thumbsUp": 0,
+        "appVersion": "5.5.0",
+        "capturedAt": "2027-01-02T02:20:10.858Z"
+      },
       {
         "id": "632cd1a8-45d7-4b46-864e-8a26705b239f",
         "score": 1,
@@ -18422,6 +18440,96 @@
     ],
     "nikke": [
       {
+        "id": "76aa1b89-cdee-4c18-add6-2488e21e834b",
+        "score": 5,
+        "text": "最高の神ゲーだよ、俺たちは1000年に1度の神ゲーと出会えた女神に感謝を",
+        "date": "2026-12-31T18:15:49.167Z",
+        "thumbsUp": 0,
+        "appVersion": "155.6.11",
+        "capturedAt": "2027-01-02T02:20:10.858Z"
+      },
+      {
+        "id": "ec6f0f07-e3c9-4722-8c6c-fd25456e4d22",
+        "score": 1,
+        "text": "新年早々110連してようやくSSR3体、しかもキャンペーンでも何でも無い恒常キャラ。 ここまでガチャが酷いとイベント重ねられてもやる気も無いです。結局石もチケットも使い切ったので終了です。以前にも50連してSSR0、確率とはいえ、流石にここまで露骨に新キャラもSSRも出ないとなると、モチベーションが下がります。全く楽しくないです。 結局キャンペーンのキャラはガチャから出ません!以前も70連して恒常以外は0、イベント初日に終了でした。3周年もナユタ100連、リバーレリオ70連、どちらもすり抜けでピックアップは0体でした。もうイベントどころか、ログインすらダルい。",
+        "date": "2026-12-31T16:45:41.261Z",
+        "thumbsUp": 44,
+        "appVersion": "155.6.11",
+        "capturedAt": "2027-01-02T02:20:10.858Z"
+      },
+      {
+        "id": "4e4dd43d-a024-42f7-a849-04e66fc898cb",
+        "score": 5,
+        "text": "最高〜",
+        "date": "2026-12-31T15:10:43.670Z",
+        "thumbsUp": 0,
+        "appVersion": "155.6.11",
+        "capturedAt": "2027-01-02T02:20:10.858Z"
+      },
+      {
+        "id": "6d03b0ee-0d0f-456d-acee-421826c182e8",
+        "score": 1,
+        "text": "レビュー数57万件とFGOの倍以上とかレビュー工作隠す気ゼロ ゲーム内容は韓国特有の下品なキャラデザインと退屈なゲーム性で微妙",
+        "date": "2026-12-31T12:13:55.987Z",
+        "thumbsUp": 1,
+        "appVersion": "155.6.11",
+        "capturedAt": "2027-01-02T02:20:10.858Z"
+      },
+      {
+        "id": "d4aaad90-c55f-4461-91de-0c92bc4f5b9b",
+        "score": 5,
+        "text": "アプリ起動時間が短縮されたので、評価戻しました。ゲームの内容はとても満足しています。",
+        "date": "2026-12-31T09:06:41.383Z",
+        "thumbsUp": 4,
+        "appVersion": "155.6.11",
+        "capturedAt": "2027-01-02T02:20:10.858Z"
+      },
+      {
+        "id": "aee379f3-eb63-4b57-9271-3aed003a3ae2",
+        "score": 5,
+        "text": "ウィルス怖い。ソシャゲの歴史史上最低さいあくの被害をもたらしたウィルスゲー。ゲーム内での感染イベントからリアルにまで発展させるとかすごいなあと感心したよ。 さすがやでチャイナコリアン！ 返答あったけどそれだけ。何も対応も補償も無い。口先だけの残念運営。そのうちスマホもやばいんじゃね？感染してからでは遅いよ。自己責任で頑張って。",
+        "date": "2026-12-31T08:35:27.648Z",
+        "thumbsUp": 3,
+        "appVersion": "155.6.11",
+        "capturedAt": "2027-01-02T02:20:10.858Z"
+      },
+      {
+        "id": "d22b2c40-f2c3-47f5-b75d-3adf64232d39",
+        "score": 4,
+        "text": "ストーリーが熱すぎる",
+        "date": "2026-12-31T05:30:37.915Z",
+        "thumbsUp": 3,
+        "appVersion": "155.6.11",
+        "capturedAt": "2027-01-02T02:20:10.858Z"
+      },
+      {
+        "id": "d523cb9a-1bea-4bfd-b92c-530c432d2066",
+        "score": 5,
+        "text": "43％からローディングが進まない… 昔よくあったあれかな？",
+        "date": "2026-12-31T02:59:21.987Z",
+        "thumbsUp": 14,
+        "appVersion": "155.6.11",
+        "capturedAt": "2027-01-02T02:20:10.858Z"
+      },
+      {
+        "id": "dce3b940-830b-4df8-a028-c2a96eefd3f1",
+        "score": 1,
+        "text": "アプリの更新のあと更新してくださいがずっとでてループします。 ゲームできません",
+        "date": "2026-12-31T02:47:51.258Z",
+        "thumbsUp": 1,
+        "appVersion": "155.6.11",
+        "capturedAt": "2027-01-02T02:20:10.858Z"
+      },
+      {
+        "id": "0f6b6adb-c33b-4cce-87a6-c7a302a1ff94",
+        "score": 5,
+        "text": "来年から新たなストーリーが始まる。更なる飛躍の年になりますように",
+        "date": "2026-12-31T02:44:37.374Z",
+        "thumbsUp": 0,
+        "appVersion": "155.6.11",
+        "capturedAt": "2027-01-02T02:20:10.858Z"
+      },
+      {
         "id": "99fb76da-0c63-4bdd-a40b-5e2c791c2a59",
         "score": 5,
         "text": "かわいい女の子たちに癒されることができるゲームです",
@@ -25407,6 +25515,24 @@
       }
     ],
     "bluearchive": [
+      {
+        "id": "00f1cd66-e129-43e2-a17a-bcfa512e7c1b",
+        "score": 5,
+        "text": "IPはとても好きなので星5です。 ◎評価できる点 ・メインコンテンツであるメインストーリーはおおよそ素晴らしいと評価できる。 特に、最終編と呼ばれる2周年時に実装されたストーリーに関しては本当に良かった。 語れば長くなるしネタバレになるから多くは言えないが、素晴らしい音楽もあり良かった。 ・そして、もう一つは生徒達との絆を結んでいくストーリー。ただ容姿だけで釣っているわけではなく、子供らしい悩みから人生そのものについての話まで、幅広い内容になっている。それを対話で深く知って、好きになっていくのが良かった。 ◎評価できない点 ・逆に、ゲーム性そのものは宜しくない。スマホではかなり操作しにくい。戦",
+        "date": "2027-01-01T02:03:47.660Z",
+        "thumbsUp": 0,
+        "appVersion": "1.76.490871",
+        "capturedAt": "2027-01-02T02:20:10.858Z"
+      },
+      {
+        "id": "0e82e830-bdb1-4dfc-8a0e-ba5fccde2dc3",
+        "score": 1,
+        "text": "久しぶりにログインしようと思ったらアカウント消えてた 機種変更もしていないのになぜ⋯？",
+        "date": "2026-12-31T14:16:36.386Z",
+        "thumbsUp": 1,
+        "appVersion": "1.76.490871",
+        "capturedAt": "2027-01-02T02:20:10.858Z"
+      },
       {
         "id": "d689ab7a-26c4-4b60-a3e3-a0a374ff6b98",
         "score": 1,
@@ -33422,15 +33548,6 @@
   "youtubeChannels": {},
   "twitter": [
     {
-      "date": "2026-11-03",
-      "stats": {
-        "totalTweets": 12,
-        "uniqueAuthors": 12,
-        "tweetsPerDay": 6,
-        "avgTextLength": 29
-      }
-    },
-    {
       "date": "2026-11-05",
       "stats": {
         "totalTweets": 12,
@@ -33684,6 +33801,15 @@
     },
     {
       "date": "2027-01-01",
+      "stats": {
+        "totalTweets": 12,
+        "uniqueAuthors": 12,
+        "tweetsPerDay": 6,
+        "avgTextLength": 29
+      }
+    },
+    {
+      "date": "2027-01-02",
       "stats": {
         "totalTweets": 12,
         "uniqueAuthors": 12,
